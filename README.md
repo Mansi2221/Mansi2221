@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=3000&pause=2000&color=58A6FF&center=true&vCenter=true&width=600&lines=I+ship+AI+into+customer+environments+%E2%80%94+not+demos;65%2B+PRs+across+LlamaIndex+%C2%B7+DSPy+%C2%B7+CrewAI+%C2%B7+LangChain;4+GitHub+Actions+on+the+Marketplace;Multi-agent+systems+%C2%B7+RAG+%C2%B7+Guardrails+%C2%B7+LLM+Eval" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=3000&pause=2000&color=58A6FF&center=true&vCenter=true&width=600&lines=I+ship+AI+into+customer+environments+%E2%80%94+not+demos;80%2B+PRs+across+LlamaIndex+%C2%B7+DSPy+%C2%B7+CrewAI+%C2%B7+LangChain;4+GitHub+Actions+on+the+Marketplace;Multi-agent+systems+%C2%B7+RAG+%C2%B7+Guardrails+%C2%B7+LLM+Eval" alt="typing" />
 </p>
 
 <p align="center">
@@ -128,7 +128,7 @@ Permission-aware enterprise AI agent with ablation study. Role-based access cont
 I contribute to the AI infrastructure I deploy with — and review others' code too.
 
 <details>
-<summary><strong>65+ PRs across 10+ repos</strong> — click to expand full list</summary>
+<summary><strong>80+ PRs across 10+ repos</strong> — click to expand full list</summary>
 
 | Repo | Fix | PR |
 |------|-----|-----|
