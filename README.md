@@ -18,9 +18,9 @@
 ### At a Glance
 
 ```
-80+ PRs        across LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · LiteLLM · Instructor · and more
+85+ PRs        across LlamaIndex · DSPy · CrewAI · LangChain · Guardrails · HuggingFace · Browser-Use · and more
 14  repos       contributed to in the AI/ML open source ecosystem
-4   Actions     published on the GitHub Marketplace
+7   Actions     published on the GitHub Marketplace
 13  reviews     code reviews on others' PRs across 7 repos
 12  projects    shipped end-to-end — from RAG pipelines to multi-agent platforms
 ```
@@ -132,6 +132,9 @@ Permission-aware enterprise AI agent with ablation study. Role-based access cont
 | **[deploy-guard](https://github.com/Mansi2221/deploy-guard)** | Blocks deploys on missing env vars, Docker issues, leaked secrets | `Mansi2221/deploy-guard@v1` |
 | **[llm-cost-check](https://github.com/Mansi2221/llm-cost-check)** | Estimates LLM API cost changes when PRs modify prompts or models | `Mansi2221/llm-cost-check@v1` |
 | **[repo-health-score](https://github.com/Mansi2221/repo-health-score)** | Scores repo health across testing, docs, deps, security, CI/CD | `Mansi2221/repo-health-score@v1` |
+| **[pr-label-bot](https://github.com/Mansi2221/pr-label-bot)** | Auto-labels PRs based on file paths changed (docs, tests, CI, etc.) | `Mansi2221/pr-label-bot@v1` |
+| **[stale-branch-cleanup](https://github.com/Mansi2221/stale-branch-cleanup)** | Finds and deletes stale branches, posts summary issue | `Mansi2221/stale-branch-cleanup@v1` |
+| **[env-audit](https://github.com/Mansi2221/env-audit)** | Audits env vars in code against .env.example — fails CI on gaps | `Mansi2221/env-audit@v1` |
 
 ---
 
@@ -140,7 +143,7 @@ Permission-aware enterprise AI agent with ablation study. Role-based access cont
 I contribute to the AI infrastructure I deploy with — and review others' code too.
 
 <details>
-<summary><strong>80+ PRs across 14 repos</strong> — click to expand full list</summary>
+<summary><strong>85+ PRs across 14 repos</strong> — click to expand full list</summary>
 
 | Repo | Fix | PR |
 |------|-----|-----|
@@ -211,6 +214,9 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 | **anthropics/anthropic-cookbook** | Updated supported models in memory cookbook | [#966](https://github.com/anthropics/anthropic-cookbook/pull/966) |
 | **instructor-ai/instructor** | Multimodal content uses wrong format in ANTHROPIC_PARALLEL_TOOLS mode | [#3152](https://github.com/567-labs/instructor/pull/3152) |
 | **AI4Finance/FinRL** | UTC-aware timestamps in CCXT processor | [#1488](https://github.com/AI4Finance-Foundation/FinRL/pull/1488) |
+| **guardrails-ai/guardrails** | AsyncGuard missing _fill_exec_opts causing stale reask values | [#1717](https://github.com/guardrails-ai/guardrails/pull/1717) |
+| **huggingface/smolagents** | Missing UTF-8 encoding corrupts non-ASCII prompts on Windows | [#3367](https://github.com/huggingface/smolagents/pull/3367) |
+| **browser-use/browser-use** | Lone surrogates crash logging sanitizer with UnicodeEncodeError | [#6587](https://github.com/browser-use/browser-use/pull/6587) |
 | **guardrails-ai/guardrails** | AsyncGuard missing _fill_exec_opts causing stale state | [#1717](https://github.com/guardrails-ai/guardrails/pull/1717) |
 | **huggingface/smolagents** | Generated app.py corrupts non-ASCII prompts on Windows | [#3367](https://github.com/huggingface/smolagents/pull/3367) |
 | **browser-use/browser-use** | printable() lone surrogates crash logging with UnicodeEncodeError | [#6587](https://github.com/browser-use/browser-use/pull/6587) |
