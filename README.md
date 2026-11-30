@@ -202,10 +202,14 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 </details>
 
 <details>
-<summary><strong>Code Reviews</strong> — 3 PR authors implemented changes based on my feedback</summary>
+<summary><strong>Code Reviews</strong> — 13 reviews across 7 repos</summary>
 
 | Repo | PR Reviewed | Feedback |
 |------|------------|----------|
+| **stanfordnlp/dspy** | [#10991](https://github.com/stanfordnlp/dspy/pull/10991) | Monotonic clock for straggler detection — start_time_map edge case |
+| **crewAIInc/crewAI** | [#10006](https://github.com/crewAIInc/crewAI/pull/10006) | Async MCP tool_filter rejection — dedup helper suggestion |
+| **run-llama/llama_index** | [#24582](https://github.com/run-llama/llama_index/pull/24582) | Reject nonpositive worker counts — error message improvement |
+| **run-llama/llama_index** | [#24585](https://github.com/run-llama/llama_index/pull/24585) | HTMLTagReader filesystem support — parameter ordering |
 | **BerriAI/litellm** | [#53578](https://github.com/BerriAI/litellm/pull/53578) | Bedrock rerank config — nested dict traversal |
 | **langchain-ai/langchain** | [#42011](https://github.com/langchain-ai/langchain/pull/42011) | Auth token provider — exception path |
 | **run-llama/llama_index** | [#24391](https://github.com/run-llama/llama_index/pull/24391) | Embedding batch perf — flagged unrelated commit |
