@@ -7,10 +7,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=3000&pause=2000&color=58A6FF&center=true&vCenter=true&width=600&lines=I+ship+AI+into+customer+environments+%E2%80%94+not+demos;80%2B+PRs+across+LlamaIndex+%C2%B7+DSPy+%C2%B7+CrewAI+%C2%B7+LangChain;4+GitHub+Actions+on+the+Marketplace;Multi-agent+systems+%C2%B7+RAG+%C2%B7+Guardrails+%C2%B7+LLM+Eval" alt="typing" />
-</p>
-
-<p align="center">
   <a href="mailto:mansianilpatil2425@gmail.com"><img src="https://img.shields.io/badge/email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/mansipatil22"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>&nbsp;
   <a href="https://ask-mansi.vercel.app"><img src="https://img.shields.io/badge/ask_my_portfolio-58A6FF?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTIxIDE1YTIgMiAwIDAgMS0yIDJINWwtNCA0VjVhMiAyIDAgMCAxIDItMmgxNGEyIDIgMCAwIDEgMiAyeiI+PC9wYXRoPjwvc3ZnPg==&logoColor=white" /></a>&nbsp;
@@ -19,24 +15,29 @@
 
 ---
 
-I build production AI systems directly with customers — scope the problem, build the full stack, deploy into their environment, iterate until it runs at 3 AM without anyone watching. At IBM, I take GenAI products from prototype to production. Before that: multi-agent systems, RAG pipelines, guardrail engines, and full-stack AI apps.
+### At a Glance
 
-**Currently:** shipping daily OSS contributions to [LlamaIndex](https://github.com/run-llama/llama_index), [DSPy](https://github.com/stanfordnlp/dspy), [CrewAI](https://github.com/crewAIInc/crewAI), [Instructor](https://github.com/instructor-ai/instructor), [LangChain](https://github.com/langchain-ai/langchain), [Pydantic](https://github.com/pydantic/pydantic) — fixing real bugs in the AI infrastructure I deploy with.
-
----
-
-### GitHub Actions — Marketplace
-
-| Action | What it does | Install |
-|--------|-------------|---------|
-| **[ai-pr-summary](https://github.com/Mansi2221/ai-pr-summary)** | Auto-generates PR descriptions from diffs using Claude or GPT | `Mansi2221/ai-pr-summary@v1` |
-| **[deploy-guard](https://github.com/Mansi2221/deploy-guard)** | Blocks deploys on missing env vars, Docker issues, leaked secrets | `Mansi2221/deploy-guard@v1` |
-| **[llm-cost-check](https://github.com/Mansi2221/llm-cost-check)** | Estimates LLM API cost changes when PRs modify prompts or models | `Mansi2221/llm-cost-check@v1` |
-| **[repo-health-score](https://github.com/Mansi2221/repo-health-score)** | Scores repo health across testing, docs, deps, security, CI/CD | `Mansi2221/repo-health-score@v1` |
+```
+80+ PRs        across LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · LiteLLM · Instructor
+11  repos       contributed to in the AI/ML open source ecosystem
+4   Actions     published on the GitHub Marketplace
+13  reviews     code reviews on others' PRs across 7 repos
+12  projects    shipped end-to-end — from RAG pipelines to multi-agent platforms
+```
 
 ---
 
-### What I've Built
+### What I Do
+
+I take AI from prototype to production — directly with customers. At IBM, I ship GenAI products into enterprise environments. Before that: multi-agent systems, RAG pipelines, guardrail engines, and full-stack AI applications.
+
+**The way I work:** I sit with the customer, scope the problem, build the full stack, deploy into their environment, and iterate until it runs at 3 AM without anyone watching.
+
+**Right now:** shipping daily OSS contributions to [LlamaIndex](https://github.com/run-llama/llama_index), [DSPy](https://github.com/stanfordnlp/dspy), [CrewAI](https://github.com/crewAIInc/crewAI), [Instructor](https://github.com/instructor-ai/instructor), [LangChain](https://github.com/langchain-ai/langchain), [Pydantic](https://github.com/pydantic/pydantic) — fixing real bugs in the AI infrastructure I deploy with.
+
+---
+
+### Projects I've Shipped
 
 <table>
 <tr>
@@ -44,7 +45,7 @@ I build production AI systems directly with customers — scope the problem, bui
 
 **[forge](https://github.com/Mansi2221/forge)** — AI Agent Evaluation Platform &nbsp; [![Live](https://img.shields.io/badge/live-58A6FF?style=flat-square)](https://web-lyart-gamma-37.vercel.app)
 
-Multi-agent workflows, RAG with vector search, LLM eval with Claude-as-Judge, guardrails (injection, PII, toxicity, hallucination), rate limiting, model fallback, cost tracking.
+Multi-agent workflows with RAG, LLM eval (Claude-as-Judge), guardrails for injection/PII/toxicity/hallucination, rate limiting, model fallback, cost tracking.
 
 `Python` `FastAPI` `Next.js` `Claude API` `LangGraph` `Docker`
 
@@ -53,7 +54,7 @@ Multi-agent workflows, RAG with vector search, LLM eval with Claude-as-Judge, gu
 
 **[deploykit](https://github.com/Mansi2221/deploykit)** — Production Readiness Scanner &nbsp; [![Live](https://img.shields.io/badge/live-39d353?style=flat-square)](https://deploykit.vercel.app)
 
-Paste a GitHub repo URL → instant production readiness report. Auto-detects project type, runs checks across security, LLM config, infra, cost, reliability. 52 tests, pip-installable.
+Paste a GitHub repo URL → instant production readiness report. 52 automated checks across security, LLM config, infra, cost, reliability. pip-installable CLI.
 
 `Python` `Next.js` `Pydantic` `Click` `Rich`
 
@@ -84,7 +85,7 @@ Hybrid retrieval (sparse + dense), cross-encoder reranking, ensemble generation 
 
 **[gitpulse](https://github.com/Mansi2221/gitpulse)** — Developer Intelligence Dashboard &nbsp; [![Live](https://img.shields.io/badge/live-A371F7?style=flat-square)](https://gitpulse-ruddy.vercel.app)
 
-Paste any GitHub username → contribution heatmap, language distribution, coding patterns, repo quality. Side-by-side developer comparison.
+Paste any GitHub username → contribution heatmap, language distribution, coding patterns, repo quality scores. Side-by-side developer comparison.
 
 `Next.js` `TypeScript` `Recharts` `GitHub API`
 
@@ -95,7 +96,7 @@ Paste any GitHub username → contribution heatmap, language distribution, codin
 
 Brief in, full BA deliverable pack out: requirements doc, RTM, test cases, RACI. Asks clarifying questions first — no hallucinated requirements.
 
-`Next.js 16` `React 19` `TypeScript` `Vercel AI SDK`
+`Next.js` `React` `TypeScript` `Vercel AI SDK`
 
 </td>
 </tr>
@@ -113,7 +114,7 @@ Brief in, full BA deliverable pack out: requirements doc, RTM, test cases, RACI.
 
 **[keystone](https://github.com/Mansi2221/keystone)** — Enterprise AI Agent with RBAC
 
-Permission-aware enterprise AI agent with ablation study. Role-based access control over tool execution.
+Permission-aware enterprise AI agent with ablation study. Role-based access control over tool execution, audit logging.
 
 `Python` `FastAPI`
 
@@ -123,12 +124,23 @@ Permission-aware enterprise AI agent with ablation study. Role-based access cont
 
 ---
 
+### GitHub Actions — Marketplace
+
+| Action | What it does | Install |
+|--------|-------------|---------|
+| **[ai-pr-summary](https://github.com/Mansi2221/ai-pr-summary)** | Auto-generates PR descriptions from diffs using Claude or GPT | `Mansi2221/ai-pr-summary@v1` |
+| **[deploy-guard](https://github.com/Mansi2221/deploy-guard)** | Blocks deploys on missing env vars, Docker issues, leaked secrets | `Mansi2221/deploy-guard@v1` |
+| **[llm-cost-check](https://github.com/Mansi2221/llm-cost-check)** | Estimates LLM API cost changes when PRs modify prompts or models | `Mansi2221/llm-cost-check@v1` |
+| **[repo-health-score](https://github.com/Mansi2221/repo-health-score)** | Scores repo health across testing, docs, deps, security, CI/CD | `Mansi2221/repo-health-score@v1` |
+
+---
+
 ### Open Source Contributions
 
 I contribute to the AI infrastructure I deploy with — and review others' code too.
 
 <details>
-<summary><strong>80+ PRs across 10+ repos</strong> — click to expand full list</summary>
+<summary><strong>80+ PRs across 11 repos</strong> — click to expand full list</summary>
 
 | Repo | Fix | PR |
 |------|-----|-----|
@@ -147,6 +159,7 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 | **run-llama/llama_index** | ZendeskReader ignores HTTP errors, no timeout | [#24422](https://github.com/run-llama/llama_index/pull/24422) |
 | **run-llama/llama_index** | Hardcoded API key in Vercel AI Gateway notebook | [#24421](https://github.com/run-llama/llama_index/pull/24421) |
 | **run-llama/llama_index** | legacy_json_to_doc crashes on null relationships | [#24420](https://github.com/run-llama/llama_index/pull/24420) |
+| **run-llama/llama_index** | Handle single-line responses in default_parser | [#24419](https://github.com/run-llama/llama_index/pull/24419) |
 | **run-llama/llama_index** | OpenAIResponses stream_chat reports failed as empty success | [#24384](https://github.com/run-llama/llama_index/pull/24384) |
 | **run-llama/llama_index** | FunctionTool drops Field(pattern=...) from schema | [#24383](https://github.com/run-llama/llama_index/pull/24383) |
 | **run-llama/llama_index** | AutoMergingRetriever missing one-chunk context gap | [#24382](https://github.com/run-llama/llama_index/pull/24382) |
@@ -154,7 +167,6 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 | **run-llama/llama_index** | NLTK cache permissions — nltk 3.10.4 rejects group-writable | [#24380](https://github.com/run-llama/llama_index/pull/24380) |
 | **run-llama/llama_index** | Triplet parser fails on nested parentheses | [#24361](https://github.com/run-llama/llama_index/pull/24361) |
 | **run-llama/llama_index** | 9 incorrect Colab badge links in LLM notebooks | [#24301](https://github.com/run-llama/llama_index/pull/24301) |
-| **run-llama/llama_index** | Handle single-line responses in default_parser | [#24419](https://github.com/run-llama/llama_index/pull/24419) |
 | **run-llama/llama_index** | Enforce chunk_size after whitespace stripping | [#24376](https://github.com/run-llama/llama_index/pull/24376) |
 | **run-llama/llama_index** | Local OpenAILike server docs — vLLM, LM Studio | [#24110](https://github.com/run-llama/llama_index/pull/24110) |
 | **stanfordnlp/dspy** | MCP tools no longer declare optional args as required | [#10992](https://github.com/stanfordnlp/dspy/pull/10992) |
@@ -235,6 +247,11 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 | **run-llama/llama_index** | MetadataFilter NOT condition semantics | [#19112](https://github.com/run-llama/llama_index/discussions/19112) |
 | **run-llama/llama_index** | OpenAILike for vLLM local inference | [#16899](https://github.com/run-llama/llama_index/discussions/16899) |
 | **run-llama/llama_index** | NLSQLTableQueryEngine debugging | [#14007](https://github.com/run-llama/llama_index/discussions/14007) |
+| **stanfordnlp/dspy** | Long context windows and optimizers | [#1461](https://github.com/stanfordnlp/dspy/discussions/1461) |
+| **stanfordnlp/dspy** | Best embedding models for coding/math | [#1428](https://github.com/stanfordnlp/dspy/discussions/1428) |
+| **stanfordnlp/dspy** | OpenSearch vector DB support | [#1526](https://github.com/stanfordnlp/dspy/discussions/1526) |
+| **stanfordnlp/dspy** | Google Model Garden integration | [#1650](https://github.com/stanfordnlp/dspy/discussions/1650) |
+| **stanfordnlp/dspy** | Whether experimental=True is still needed in 2.5+ | [#1699](https://github.com/stanfordnlp/dspy/discussions/1699) |
 
 </details>
 
@@ -244,7 +261,7 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 
 ```
 Languages       Python · TypeScript · SQL
-AI/ML           Claude API · LangChain · LangGraph · DSPy · CrewAI · LiteLLM · Vercel AI SDK · FAISS · HuggingFace
+AI/ML           Claude API · LangChain · LangGraph · DSPy · CrewAI · LiteLLM · Instructor · Vercel AI SDK · FAISS · HuggingFace
 Backend         FastAPI · Node.js · Supabase · PostgreSQL · Redis
 Frontend        Next.js (App Router) · React · Tailwind CSS · shadcn/ui
 Infrastructure  Docker · Vercel · AWS · GitHub Actions
