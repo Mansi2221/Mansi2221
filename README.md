@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=3000&pause=2000&color=58A6FF&center=true&vCenter=true&width=600&lines=I+ship+AI+into+customer+environments+%E2%80%94+not+demos;60%2B+merged+PRs+across+LlamaIndex+%C2%B7+DSPy+%C2%B7+CrewAI+%C2%B7+LangChain;4+GitHub+Actions+on+the+Marketplace;Multi-agent+systems+%C2%B7+RAG+%C2%B7+Guardrails+%C2%B7+LLM+Eval" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=3000&pause=2000&color=58A6FF&center=true&vCenter=true&width=600&lines=I+ship+AI+into+customer+environments+%E2%80%94+not+demos;65%2B+PRs+across+LlamaIndex+%C2%B7+DSPy+%C2%B7+CrewAI+%C2%B7+LangChain;4+GitHub+Actions+on+the+Marketplace;Multi-agent+systems+%C2%B7+RAG+%C2%B7+Guardrails+%C2%B7+LLM+Eval" alt="typing" />
 </p>
 
 <p align="center">
@@ -128,10 +128,17 @@ Permission-aware enterprise AI agent with ablation study. Role-based access cont
 I contribute to the AI infrastructure I deploy with — and review others' code too.
 
 <details>
-<summary><strong>60+ PRs across 10 repos</strong> — click to expand full list</summary>
+<summary><strong>65+ PRs across 10+ repos</strong> — click to expand full list</summary>
 
 | Repo | Fix | PR |
 |------|-----|-----|
+| **run-llama/llama_index** | SimpleVectorStore respects similarity_top_k=0, skips NaN | [#24584](https://github.com/run-llama/llama_index/pull/24584) |
+| **run-llama/llama_index** | JSONReader silently drops records when clean_json is None | [#24583](https://github.com/run-llama/llama_index/pull/24583) |
+| **run-llama/llama_index** | get_top_k_embeddings respects similarity_top_k=0 | [#24557](https://github.com/run-llama/llama_index/pull/24557) |
+| **run-llama/llama_index** | SimpleVectorStore.delete_nodes rejects empty filters | [#24556](https://github.com/run-llama/llama_index/pull/24556) |
+| **run-llama/llama_index** | Guard delete_nodes against empty MetadataFilters wiping store | [#24546](https://github.com/run-llama/llama_index/pull/24546) |
+| **run-llama/llama_index** | SimpleVectorStore similarity_top_k=0 and NaN handling | [#24545](https://github.com/run-llama/llama_index/pull/24545) |
+| **run-llama/llama_index** | CodeActAgent preserves memory block in system message | [#24497](https://github.com/run-llama/llama_index/pull/24497) |
 | **run-llama/llama_index** | SimpleVectorStore TypeError on heterogeneous range filters | [#24488](https://github.com/run-llama/llama_index/pull/24488) |
 | **run-llama/llama_index** | SimpleVectorStore conflates bool and int in EQ/NE filters | [#24487](https://github.com/run-llama/llama_index/pull/24487) |
 | **run-llama/llama_index** | VoyageEmbedding drops output dimension/dtype in multimodal | [#24486](https://github.com/run-llama/llama_index/pull/24486) |
@@ -147,13 +154,27 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 | **run-llama/llama_index** | NLTK cache permissions — nltk 3.10.4 rejects group-writable | [#24380](https://github.com/run-llama/llama_index/pull/24380) |
 | **run-llama/llama_index** | Triplet parser fails on nested parentheses | [#24361](https://github.com/run-llama/llama_index/pull/24361) |
 | **run-llama/llama_index** | 9 incorrect Colab badge links in LLM notebooks | [#24301](https://github.com/run-llama/llama_index/pull/24301) |
+| **run-llama/llama_index** | Handle single-line responses in default_parser | [#24419](https://github.com/run-llama/llama_index/pull/24419) |
+| **run-llama/llama_index** | Enforce chunk_size after whitespace stripping | [#24376](https://github.com/run-llama/llama_index/pull/24376) |
 | **run-llama/llama_index** | Local OpenAILike server docs — vLLM, LM Studio | [#24110](https://github.com/run-llama/llama_index/pull/24110) |
+| **stanfordnlp/dspy** | MCP tools no longer declare optional args as required | [#10992](https://github.com/stanfordnlp/dspy/pull/10992) |
+| **stanfordnlp/dspy** | Evaluate prints plain text truncation note outside notebooks | [#10982](https://github.com/stanfordnlp/dspy/pull/10982) |
+| **stanfordnlp/dspy** | Tool.from_langchain excludes InjectedToolArg params | [#10981](https://github.com/stanfordnlp/dspy/pull/10981) |
+| **stanfordnlp/dspy** | ReAct submit tool excludes placeholder descriptions | [#10979](https://github.com/stanfordnlp/dspy/pull/10979) |
+| **stanfordnlp/dspy** | StreamListener end_identifier regex tolerates whitespace | [#10969](https://github.com/stanfordnlp/dspy/pull/10969) |
 | **stanfordnlp/dspy** | ChatAdapter completed marker regex | [#10967](https://github.com/stanfordnlp/dspy/pull/10967) |
 | **stanfordnlp/dspy** | JSONAdapter alphabetising Pydantic property names | [#10940](https://github.com/stanfordnlp/dspy/pull/10940) |
 | **stanfordnlp/dspy** | Semantic judge metrics turning NaN into perfect scores | [#10939](https://github.com/stanfordnlp/dspy/pull/10939) |
 | **stanfordnlp/dspy** | ReAct packing tool erasing item list from history | [#10938](https://github.com/stanfordnlp/dspy/pull/10938) |
 | **stanfordnlp/dspy** | Empty signature instructions replaced with default | [#10937](https://github.com/stanfordnlp/dspy/pull/10937) |
 | **stanfordnlp/dspy** | COPRO.compile crash on Evaluate constructor-only params | [#10936](https://github.com/stanfordnlp/dspy/pull/10936) |
+| **stanfordnlp/dspy** | Tool args mutation leaking into ReAct history | [#10941](https://github.com/stanfordnlp/dspy/pull/10941) |
+| **crewAIInc/crewAI** | Replace all template placeholders in scaffolded READMEs | [#10011](https://github.com/crewAIInc/crewAI/pull/10011) |
+| **crewAIInc/crewAI** | Prevent catastrophic regex backtracking in output parser | [#10010](https://github.com/crewAIInc/crewAI/pull/10010) |
+| **crewAIInc/crewAI** | CrewOutput.json finds last non-skipped task output | [#9923](https://github.com/crewAIInc/crewAI/pull/9923) |
+| **crewAIInc/crewAI** | ScrapeElementFromWebsiteTool handles partial init | [#9890](https://github.com/crewAIInc/crewAI/pull/9890) |
+| **crewAIInc/crewAI** | Reflect before_tool_call hook arg mutations in history | [#9812](https://github.com/crewAIInc/crewAI/pull/9812) |
+| **crewAIInc/crewAI** | Deepcopy knowledge sources in Crew/Agent.copy() | [#9811](https://github.com/crewAIInc/crewAI/pull/9811) |
 | **crewAIInc/crewAI** | Azure completion params missing seed | [#9809](https://github.com/crewAIInc/crewAI/pull/9809) |
 | **crewAIInc/crewAI** | Gemini completion params missing seed | [#9748](https://github.com/crewAIInc/crewAI/pull/9748) |
 | **crewAIInc/crewAI** | Offline custom LLM quick-start docs | [#9700](https://github.com/crewAIInc/crewAI/pull/9700) |
@@ -161,6 +182,10 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 | **crewAIInc/crewAI** | Offline custom LLM example | [#9651](https://github.com/crewAIInc/crewAI/pull/9651) |
 | **crewAIInc/crewAI** | Agent.copy() sharing mutable LLM dicts | [#9650](https://github.com/crewAIInc/crewAI/pull/9650) |
 | **crewAIInc/crewAI** | Token usage double-counting on shared LLM | [#9644](https://github.com/crewAIInc/crewAI/pull/9644) |
+| **langchain-ai/langchain** | Preserve `stop` tokens with explicit Ollama options dict | [#42183](https://github.com/langchain-ai/langchain/pull/42183) |
+| **langchain-ai/langchain** | Handle content blocks with no `type` key in Responses API | [#42157](https://github.com/langchain-ai/langchain/pull/42157) |
+| **langchain-ai/langchain** | convert_to_messages treats bare string as single message | [#42142](https://github.com/langchain-ai/langchain/pull/42142) |
+| **langchain-ai/langchain** | Strip `\r` from CRLF line endings in list output parsers | [#42104](https://github.com/langchain-ai/langchain/pull/42104) |
 | **langchain-ai/langchain** | MCP tool args named config/run_manager silently swallowed | [#42023](https://github.com/langchain-ai/langchain/pull/42023) |
 | **pydantic/pydantic** | Negative indices in include/exclude on Sequence fields | [#14380](https://github.com/pydantic/pydantic/pull/14380) |
 | **BerriAI/litellm** | max_parallel_requests admitting 2x after cache expiry | [#53577](https://github.com/BerriAI/litellm/pull/53577) |
