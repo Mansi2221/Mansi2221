@@ -18,8 +18,8 @@
 ### At a Glance
 
 ```
-80+ PRs        across LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · LiteLLM · Instructor
-11  repos       contributed to in the AI/ML open source ecosystem
+80+ PRs        across LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · LiteLLM · Instructor · and more
+14  repos       contributed to in the AI/ML open source ecosystem
 4   Actions     published on the GitHub Marketplace
 13  reviews     code reviews on others' PRs across 7 repos
 12  projects    shipped end-to-end — from RAG pipelines to multi-agent platforms
@@ -140,7 +140,7 @@ Permission-aware enterprise AI agent with ablation study. Role-based access cont
 I contribute to the AI infrastructure I deploy with — and review others' code too.
 
 <details>
-<summary><strong>80+ PRs across 11 repos</strong> — click to expand full list</summary>
+<summary><strong>80+ PRs across 14 repos</strong> — click to expand full list</summary>
 
 | Repo | Fix | PR |
 |------|-----|-----|
@@ -211,6 +211,9 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 | **anthropics/anthropic-cookbook** | Updated supported models in memory cookbook | [#966](https://github.com/anthropics/anthropic-cookbook/pull/966) |
 | **instructor-ai/instructor** | Multimodal content uses wrong format in ANTHROPIC_PARALLEL_TOOLS mode | [#3152](https://github.com/567-labs/instructor/pull/3152) |
 | **AI4Finance/FinRL** | UTC-aware timestamps in CCXT processor | [#1488](https://github.com/AI4Finance-Foundation/FinRL/pull/1488) |
+| **guardrails-ai/guardrails** | AsyncGuard missing _fill_exec_opts causing stale state | [#1717](https://github.com/guardrails-ai/guardrails/pull/1717) |
+| **huggingface/smolagents** | Generated app.py corrupts non-ASCII prompts on Windows | [#3367](https://github.com/huggingface/smolagents/pull/3367) |
+| **browser-use/browser-use** | printable() lone surrogates crash logging with UnicodeEncodeError | [#6587](https://github.com/browser-use/browser-use/pull/6587) |
 
 </details>
 
