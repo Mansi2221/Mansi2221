@@ -21,7 +21,7 @@
 
 I build production AI systems directly with customers — scope the problem, build the full stack, deploy into their environment, iterate until it runs at 3 AM without anyone watching. At IBM, I take GenAI products from prototype to production. Before that: multi-agent systems, RAG pipelines, guardrail engines, and full-stack AI apps.
 
-**Currently:** shipping daily OSS contributions to [LlamaIndex](https://github.com/run-llama/llama_index), [DSPy](https://github.com/stanfordnlp/dspy), [CrewAI](https://github.com/crewAIInc/crewAI), [LangChain](https://github.com/langchain-ai/langchain), [Pydantic](https://github.com/pydantic/pydantic) — fixing real bugs in the AI infrastructure I deploy with.
+**Currently:** shipping daily OSS contributions to [LlamaIndex](https://github.com/run-llama/llama_index), [DSPy](https://github.com/stanfordnlp/dspy), [CrewAI](https://github.com/crewAIInc/crewAI), [Instructor](https://github.com/instructor-ai/instructor), [LangChain](https://github.com/langchain-ai/langchain), [Pydantic](https://github.com/pydantic/pydantic) — fixing real bugs in the AI infrastructure I deploy with.
 
 ---
 
@@ -197,6 +197,7 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 | **anthropics/anthropic-cookbook** | Stray = in evals grader prompt | [#973](https://github.com/anthropics/anthropic-cookbook/pull/973) |
 | **anthropics/anthropic-cookbook** | Session browser blank lines | [#972](https://github.com/anthropics/anthropic-cookbook/pull/972) |
 | **anthropics/anthropic-cookbook** | Updated supported models in memory cookbook | [#966](https://github.com/anthropics/anthropic-cookbook/pull/966) |
+| **instructor-ai/instructor** | Multimodal content uses wrong format in ANTHROPIC_PARALLEL_TOOLS mode | [#3152](https://github.com/567-labs/instructor/pull/3152) |
 | **AI4Finance/FinRL** | UTC-aware timestamps in CCXT processor | [#1488](https://github.com/AI4Finance-Foundation/FinRL/pull/1488) |
 
 </details>
