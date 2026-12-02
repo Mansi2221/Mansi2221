@@ -285,11 +285,11 @@ Specialization  Multi-agent systems · RAG · Guardrails · LLM Evaluation · Pr
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mansi2221&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="48%" alt="streak" />
-  <img src="https://github-readme-stats.vercel.app/api?username=Mansi2221&show_icons=true&theme=transparent&hide_border=true&icon_color=58A6FF&title_color=58A6FF&include_all_commits=true&count_private=true" width="48%" alt="stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mansi2221&theme=github_dark" width="48%" alt="stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mansi2221&theme=github-compact&hide_border=true&area=true" width="95%" alt="activity" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mansi2221&theme=github_dark" width="95%" alt="activity" />
 </p>
 
 <p align="center">
