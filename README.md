@@ -18,10 +18,10 @@
 ### At a Glance
 
 ```
-85+ PRs        across LlamaIndex · DSPy · CrewAI · LangChain · Guardrails · HuggingFace · Browser-Use · and more
+70+ PRs        across LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · Guardrails · HuggingFace · Browser-Use · and more
 14  repos       contributed to in the AI/ML open source ecosystem
 7   Actions     published on the GitHub Marketplace
-13  reviews     code reviews on others' PRs across 7 repos
+28  reviews     code reviews on others' PRs across 8 repos
 12  projects    shipped end-to-end — from RAG pipelines to multi-agent platforms
 ```
 
@@ -143,7 +143,7 @@ Permission-aware enterprise AI agent with ablation study. Role-based access cont
 I contribute to the AI infrastructure I deploy with — and review others' code too.
 
 <details>
-<summary><strong>85+ PRs across 14 repos</strong> — click to expand full list</summary>
+<summary><strong>70+ PRs across 14 repos</strong> — click to expand full list</summary>
 
 | Repo | Fix | PR |
 |------|-----|-----|
@@ -217,14 +217,11 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 | **guardrails-ai/guardrails** | AsyncGuard missing _fill_exec_opts causing stale reask values | [#1717](https://github.com/guardrails-ai/guardrails/pull/1717) |
 | **huggingface/smolagents** | Missing UTF-8 encoding corrupts non-ASCII prompts on Windows | [#3367](https://github.com/huggingface/smolagents/pull/3367) |
 | **browser-use/browser-use** | Lone surrogates crash logging sanitizer with UnicodeEncodeError | [#6587](https://github.com/browser-use/browser-use/pull/6587) |
-| **guardrails-ai/guardrails** | AsyncGuard missing _fill_exec_opts causing stale state | [#1717](https://github.com/guardrails-ai/guardrails/pull/1717) |
-| **huggingface/smolagents** | Generated app.py corrupts non-ASCII prompts on Windows | [#3367](https://github.com/huggingface/smolagents/pull/3367) |
-| **browser-use/browser-use** | printable() lone surrogates crash logging with UnicodeEncodeError | [#6587](https://github.com/browser-use/browser-use/pull/6587) |
 
 </details>
 
 <details>
-<summary><strong>Code Reviews</strong> — 13 reviews across 7 repos</summary>
+<summary><strong>Code Reviews</strong> — 28 reviews across 8 repos</summary>
 
 | Repo | PR Reviewed | Feedback |
 |------|------------|----------|
@@ -241,6 +238,11 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 | **stanfordnlp/dspy** | [#10943](https://github.com/stanfordnlp/dspy/pull/10943) | Variadic tuple Ellipsis rendering |
 | **stanfordnlp/dspy** | [#10942](https://github.com/stanfordnlp/dspy/pull/10942) | UTF-8 encoding for Evaluate results |
 | **pydantic/pydantic** | [#14374](https://github.com/pydantic/pydantic/pull/14374) | ImportString TypeError for relative paths |
+| **stanfordnlp/dspy** | [#10999](https://github.com/stanfordnlp/dspy/pull/10999) | Duplicate ChatAdapter output-field headers — fail-fast placement |
+| **stanfordnlp/dspy** | [#10998](https://github.com/stanfordnlp/dspy/pull/10998) | Non-positive embedding batch sizes — unrelated lock file diff |
+| **stanfordnlp/dspy** | [#10997](https://github.com/stanfordnlp/dspy/pull/10997) | Tool trace serialization fallback — Pydantic version note |
+| **crewAIInc/crewAI** | [#10123](https://github.com/crewAIInc/crewAI/pull/10123) | Non-OpenAI embedding provider defaults |
+| **crewAIInc/crewAI** | [#10119](https://github.com/crewAIInc/crewAI/pull/10119) | semver ReDoS security bump |
 
 </details>
 
