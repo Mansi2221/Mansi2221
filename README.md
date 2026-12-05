@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <sub>Full-stack AI engineer — Python · TypeScript · Next.js · React · FastAPI · LangGraph · RAG · LLM agents · vector DBs · MCP · open source contributor</sub>
+</p>
+
+<p align="center">
   <a href="mailto:mansianilpatil2425@gmail.com"><img src="https://img.shields.io/badge/email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/mansipatil22"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>&nbsp;
   <a href="https://ask-mansi.vercel.app"><img src="https://img.shields.io/badge/ask_my_portfolio-58A6FF?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTIxIDE1YTIgMiAwIDAgMS0yIDJINWwtNCA0VjVhMiAyIDAgMCAxIDItMmgxNGEyIDIgMCAwIDEgMiAyeiI+PC9wYXRoPjwvc3ZnPg==&logoColor=white" /></a>&nbsp;
@@ -18,12 +22,27 @@
 ### At a Glance
 
 ```
-70+ PRs        across LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · Guardrails · HuggingFace · Browser-Use · and more
-14  repos       contributed to in the AI/ML open source ecosystem
+70+ PRs        across LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · Guardrails · HuggingFace · Browser-Use · qdrant-client · and more
+15  repos       contributed to in the AI/ML open source ecosystem
 7   Actions     published on the GitHub Marketplace
 36  reviews     code reviews on others' PRs across 8 repos
 12  projects    shipped end-to-end — from RAG pipelines to multi-agent platforms
 ```
+
+---
+
+### This Week — Active PRs
+
+Six fresh bug fixes opened on **qdrant/qdrant-client** (Dec 5, 2026), each with a server-parity reproduction and regression tests:
+
+| PR | Fix |
+|-----|-----|
+| [#1747](https://github.com/qdrant/qdrant-client/pull/1747) | Local mode raises on unknown vector names in `with_vectors` — matches server |
+| [#1748](https://github.com/qdrant/qdrant-client/pull/1748) | URL parsing: schemeless Docker Compose hosts like `qdrant:6333` now resolve |
+| [#1749](https://github.com/qdrant/qdrant-client/pull/1749) | GeoPolygon ring validation in local mode (closed + ≥4 points) |
+| [#1750](https://github.com/qdrant/qdrant-client/pull/1750) | `api_key` now replaces `api-key` header for gRPC too, not just REST |
+| [#1751](https://github.com/qdrant/qdrant-client/pull/1751) | `search_matrix_*` raises on unknown `using=` vector name |
+| [#1752](https://github.com/qdrant/qdrant-client/pull/1752) | `score_threshold` compared at f32 precision to match server |
 
 ---
 
@@ -213,6 +232,12 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 | **anthropics/anthropic-cookbook** | Session browser blank lines | [#972](https://github.com/anthropics/anthropic-cookbook/pull/972) |
 | **anthropics/anthropic-cookbook** | Updated supported models in memory cookbook | [#966](https://github.com/anthropics/anthropic-cookbook/pull/966) |
 | **instructor-ai/instructor** | Multimodal content uses wrong format in ANTHROPIC_PARALLEL_TOOLS mode | [#3152](https://github.com/567-labs/instructor/pull/3152) |
+| **qdrant/qdrant-client** | Local mode raises on unknown `with_vectors` name | [#1747](https://github.com/qdrant/qdrant-client/pull/1747) |
+| **qdrant/qdrant-client** | URL parsing for schemeless Docker Compose hosts | [#1748](https://github.com/qdrant/qdrant-client/pull/1748) |
+| **qdrant/qdrant-client** | GeoPolygon ring validation in local mode | [#1749](https://github.com/qdrant/qdrant-client/pull/1749) |
+| **qdrant/qdrant-client** | `api_key` replaces `api-key` header for gRPC | [#1750](https://github.com/qdrant/qdrant-client/pull/1750) |
+| **qdrant/qdrant-client** | `search_matrix_*` raises on unknown `using=` | [#1751](https://github.com/qdrant/qdrant-client/pull/1751) |
+| **qdrant/qdrant-client** | `score_threshold` at f32 precision | [#1752](https://github.com/qdrant/qdrant-client/pull/1752) |
 | **AI4Finance/FinRL** | UTC-aware timestamps in CCXT processor | [#1488](https://github.com/AI4Finance-Foundation/FinRL/pull/1488) |
 | **guardrails-ai/guardrails** | AsyncGuard missing _fill_exec_opts causing stale reask values | [#1717](https://github.com/guardrails-ai/guardrails/pull/1717) |
 | **huggingface/smolagents** | Missing UTF-8 encoding corrupts non-ASCII prompts on Windows | [#3367](https://github.com/huggingface/smolagents/pull/3367) |
@@ -221,7 +246,7 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 </details>
 
 <details>
-<summary><strong>Code Reviews</strong> — 28 reviews across 8 repos</summary>
+<summary><strong>Code Reviews</strong> — 36 reviews across 8 repos</summary>
 
 | Repo | PR Reviewed | Feedback |
 |------|------------|----------|
@@ -280,7 +305,7 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 
 ```
 Languages       Python · TypeScript · SQL
-AI/ML           Claude API · LangChain · LangGraph · DSPy · CrewAI · LiteLLM · Instructor · Vercel AI SDK · FAISS · HuggingFace
+AI/ML           Claude API · LangChain · LangGraph · DSPy · CrewAI · LiteLLM · Instructor · Vercel AI SDK · FAISS · Qdrant · HuggingFace · MCP
 Backend         FastAPI · Node.js · Supabase · PostgreSQL · Redis
 Frontend        Next.js (App Router) · React · Tailwind CSS · shadcn/ui
 Infrastructure  Docker · Vercel · AWS · GitHub Actions
