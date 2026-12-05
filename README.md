@@ -21,7 +21,7 @@
 70+ PRs        across LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · Guardrails · HuggingFace · Browser-Use · and more
 14  repos       contributed to in the AI/ML open source ecosystem
 7   Actions     published on the GitHub Marketplace
-28  reviews     code reviews on others' PRs across 8 repos
+36  reviews     code reviews on others' PRs across 8 repos
 12  projects    shipped end-to-end — from RAG pipelines to multi-agent platforms
 ```
 
@@ -225,6 +225,14 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 
 | Repo | PR Reviewed | Feedback |
 |------|------------|----------|
+| **stanfordnlp/dspy** | [#11024](https://github.com/stanfordnlp/dspy/pull/11024) | DeepSeek json_schema rejection — OpenRouter edge case flagged |
+| **stanfordnlp/dspy** | [#11022](https://github.com/stanfordnlp/dspy/pull/11022) | Flagged duplicate of #10938 — deepcopy tool call args |
+| **stanfordnlp/dspy** | [#11019](https://github.com/stanfordnlp/dspy/pull/11019) | Flagged duplicate of #10937 — empty instruction preservation |
+| **crewAIInc/crewAI** | [#10250](https://github.com/crewAIInc/crewAI/pull/10250) | Double-checked locking for flow_definition cache — import ordering nit |
+| **crewAIInc/crewAI** | [#10249](https://github.com/crewAIInc/crewAI/pull/10249) | Absolute output_file path fix — template-only slash stripping |
+| **crewAIInc/crewAI** | [#10248](https://github.com/crewAIInc/crewAI/pull/10248) | LLM mutable state isolation — deepcopy scoping review |
+| **run-llama/llama_index** | [#24722](https://github.com/run-llama/llama_index/pull/24722) | IS_EMPTY postgres filter — duplicate PR flagged, test quality noted |
+| **browser-use/browser-use** | [#6608](https://github.com/browser-use/browser-use/pull/6608) | Telemetry test timing fix — cold-start isolation |
 | **stanfordnlp/dspy** | [#10991](https://github.com/stanfordnlp/dspy/pull/10991) | Monotonic clock for straggler detection — start_time_map edge case |
 | **crewAIInc/crewAI** | [#10006](https://github.com/crewAIInc/crewAI/pull/10006) | Async MCP tool_filter rejection — dedup helper suggestion |
 | **run-llama/llama_index** | [#24582](https://github.com/run-llama/llama_index/pull/24582) | Reject nonpositive worker counts — error message improvement |
