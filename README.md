@@ -22,27 +22,32 @@
 ### At a Glance
 
 ```
-70+ PRs        across LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · Guardrails · HuggingFace · Browser-Use · qdrant-client · and more
-15  repos       contributed to in the AI/ML open source ecosystem
+107 PRs        across vLLM · LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · HuggingFace · Qdrant · Instructor · Agno · Browser-Use · and more
+25  repos       contributed to in the AI/ML open source ecosystem
 7   Actions     published on the GitHub Marketplace
-36  reviews     code reviews on others' PRs across 8 repos
+81  reviews     code reviews on others' PRs
 12  projects    shipped end-to-end — from RAG pipelines to multi-agent platforms
 ```
 
 ---
 
-### This Week — Active PRs
+### Currently Active — Open PRs
 
-Six fresh bug fixes opened on **qdrant/qdrant-client** (Dec 5, 2026), each with a server-parity reproduction and regression tests:
+20 open PRs across major AI/ML infrastructure repos, with review feedback addressed:
 
-| PR | Fix |
-|-----|-----|
-| [#1747](https://github.com/qdrant/qdrant-client/pull/1747) | Local mode raises on unknown vector names in `with_vectors` — matches server |
-| [#1748](https://github.com/qdrant/qdrant-client/pull/1748) | URL parsing: schemeless Docker Compose hosts like `qdrant:6333` now resolve |
-| [#1749](https://github.com/qdrant/qdrant-client/pull/1749) | GeoPolygon ring validation in local mode (closed + ≥4 points) |
-| [#1750](https://github.com/qdrant/qdrant-client/pull/1750) | `api_key` now replaces `api-key` header for gRPC too, not just REST |
-| [#1751](https://github.com/qdrant/qdrant-client/pull/1751) | `search_matrix_*` raises on unknown `using=` vector name |
-| [#1752](https://github.com/qdrant/qdrant-client/pull/1752) | `score_threshold` compared at f32 precision to match server |
+| Repo | PR | Fix |
+|------|-----|-----|
+| **vllm-project/vllm** | [#72124](https://github.com/vllm-project/vllm/pull/72124) | Beam search sets `finish_reason='length'` when max_tokens exhausted |
+| **agno-agi/agno** | [#12192](https://github.com/agno-agi/agno/pull/12192) | Forward MCP tool title and annotations to local Function |
+| **agno-agi/agno** | [#12191](https://github.com/agno-agi/agno/pull/12191) | Forward `base_url` to VoyageAI embedder clients |
+| **567-labs/instructor** | [#3194](https://github.com/567-labs/instructor/pull/3194) | Merge `system=` kwarg with history system messages in GenAI |
+| **567-labs/instructor** | [#3193](https://github.com/567-labs/instructor/pull/3193) | Render Jinja context before converting messages in xAI |
+| **qdrant/qdrant-client** | [#1747](https://github.com/qdrant/qdrant-client/pull/1747)–[#1752](https://github.com/qdrant/qdrant-client/pull/1752) | 6 local-mode fixes — vector validation, gRPC auth, GeoPolygon, f32 precision |
+| **browser-use/browser-use** | [#6587](https://github.com/browser-use/browser-use/pull/6587) | Escape lone surrogates in `printable()` — verified by reviewer |
+| **huggingface/smolagents** | [#3367](https://github.com/huggingface/smolagents/pull/3367) | UTF-8 encoding for `prompts.yaml` in generated apps |
+| **huggingface/transformers** | [#51783](https://github.com/huggingface/transformers/pull/51783) | Fix typos in code comments |
+| **huggingface/datasets** | [#9326](https://github.com/huggingface/datasets/pull/9326) | Fix typo in test comments |
+| **huggingface/accelerate** | [#4627](https://github.com/huggingface/accelerate/pull/4627) | Fix grammar in big model inference guide |
 
 ---
 
@@ -52,7 +57,7 @@ I take AI from prototype to production — directly with customers. At IBM, I sh
 
 **The way I work:** I sit with the customer, scope the problem, build the full stack, deploy into their environment, and iterate until it runs at 3 AM without anyone watching.
 
-**Right now:** shipping daily OSS contributions to [LlamaIndex](https://github.com/run-llama/llama_index), [DSPy](https://github.com/stanfordnlp/dspy), [CrewAI](https://github.com/crewAIInc/crewAI), [Instructor](https://github.com/instructor-ai/instructor), [LangChain](https://github.com/langchain-ai/langchain), [Pydantic](https://github.com/pydantic/pydantic) — fixing real bugs in the AI infrastructure I deploy with.
+**Right now:** shipping daily OSS contributions to [vLLM](https://github.com/vllm-project/vllm), [LlamaIndex](https://github.com/run-llama/llama_index), [DSPy](https://github.com/stanfordnlp/dspy), [CrewAI](https://github.com/crewAIInc/crewAI), [Instructor](https://github.com/567-labs/instructor), [Qdrant](https://github.com/qdrant/qdrant-client), [Agno](https://github.com/agno-agi/agno), [LangChain](https://github.com/langchain-ai/langchain), [HuggingFace](https://github.com/huggingface) — fixing real bugs in the AI infrastructure I deploy with.
 
 ---
 
@@ -162,10 +167,22 @@ Permission-aware enterprise AI agent with ablation study. Role-based access cont
 I contribute to the AI infrastructure I deploy with — and review others' code too.
 
 <details>
-<summary><strong>70+ PRs across 14 repos</strong> — click to expand full list</summary>
+<summary><strong>107 PRs across 25 repos</strong> — click to expand full list</summary>
 
 | Repo | Fix | PR |
 |------|-----|-----|
+| **vllm-project/vllm** | Set `finish_reason='length'` when offline beam search exhausts max_tokens | [#72124](https://github.com/vllm-project/vllm/pull/72124) |
+| **agno-agi/agno** | Forward MCP tool title and annotations to local Function | [#12192](https://github.com/agno-agi/agno/pull/12192) |
+| **agno-agi/agno** | Forward `base_url` to VoyageAI embedder clients | [#12191](https://github.com/agno-agi/agno/pull/12191) |
+| **567-labs/instructor** | Merge `system=` kwarg with history system messages in GenAI | [#3194](https://github.com/567-labs/instructor/pull/3194) |
+| **567-labs/instructor** | Render Jinja context before converting messages in xAI | [#3193](https://github.com/567-labs/instructor/pull/3193) |
+| **567-labs/instructor** | Fix "dependant" → "dependent" in task_planner example | [#3192](https://github.com/567-labs/instructor/pull/3192) |
+| **huggingface/transformers** | Fix typos in code comments | [#51783](https://github.com/huggingface/transformers/pull/51783) |
+| **huggingface/datasets** | Fix typo "ouput" → "output" in test comments | [#9326](https://github.com/huggingface/datasets/pull/9326) |
+| **huggingface/accelerate** | Fix grammar in big model inference guide | [#4627](https://github.com/huggingface/accelerate/pull/4627) |
+| **BerriAI/litellm** | Fix "Exception occured" → "Exception occurred" in log messages | [#56576](https://github.com/BerriAI/litellm/pull/56576) |
+| **crewAIInc/crewAI** | Fix "occured" → "occurred" in brightdata_tool error messages | [#10261](https://github.com/crewAIInc/crewAI/pull/10261) |
+| **qdrant/qdrant-client** | Reject empty feedback list in RelevanceFeedbackInput | [#1753](https://github.com/qdrant/qdrant-client/pull/1753) |
 | **run-llama/llama_index** | SimpleVectorStore respects similarity_top_k=0, skips NaN | [#24584](https://github.com/run-llama/llama_index/pull/24584) |
 | **run-llama/llama_index** | JSONReader silently drops records when clean_json is None | [#24583](https://github.com/run-llama/llama_index/pull/24583) |
 | **run-llama/llama_index** | get_top_k_embeddings respects similarity_top_k=0 | [#24557](https://github.com/run-llama/llama_index/pull/24557) |
@@ -246,7 +263,7 @@ I contribute to the AI infrastructure I deploy with — and review others' code 
 </details>
 
 <details>
-<summary><strong>Code Reviews</strong> — 36 reviews across 8 repos</summary>
+<summary><strong>Code Reviews</strong> — 81 reviews across 10+ repos</summary>
 
 | Repo | PR Reviewed | Feedback |
 |------|------------|----------|
