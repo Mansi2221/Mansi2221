@@ -22,18 +22,19 @@
 ### At a Glance
 
 ```
-107 PRs        across vLLM · LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · HuggingFace · Qdrant · Instructor · Agno · Browser-Use · and more
+107 PRs        across vLLM · LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · HuggingFace · Qdrant · Instructor · Agno · Browser-Use · Guardrails · and more
 25  repos       contributed to in the AI/ML open source ecosystem
 7   Actions     published on the GitHub Marketplace
 81  reviews     code reviews on others' PRs
 12  projects    shipped end-to-end — from RAG pipelines to multi-agent platforms
+86  commits     today alone (Dec 12) — repo improvements, CI, security policies, OSS fixes
 ```
 
 ---
 
 ### Currently Active — Open PRs
 
-20 open PRs across major AI/ML infrastructure repos, with review feedback addressed:
+30 open PRs across major AI/ML infrastructure repos, with review feedback addressed:
 
 | Repo | PR | Fix |
 |------|-----|-----|
@@ -48,6 +49,10 @@
 | **huggingface/transformers** | [#51783](https://github.com/huggingface/transformers/pull/51783) | Fix typos in code comments |
 | **huggingface/datasets** | [#9326](https://github.com/huggingface/datasets/pull/9326) | Fix typo in test comments |
 | **huggingface/accelerate** | [#4627](https://github.com/huggingface/accelerate/pull/4627) | Fix grammar in big model inference guide |
+| **stanfordnlp/dspy** | [#10992](https://github.com/stanfordnlp/dspy/pull/10992) | MCP tools no longer declare optional args as required |
+| **crewAIInc/crewAI** | [#10010](https://github.com/crewAIInc/crewAI/pull/10010) | Prevent catastrophic regex backtracking in output parser |
+| **guardrails-ai/guardrails** | [#1717](https://github.com/guardrails-ai/guardrails/pull/1717) | AsyncGuard missing `_fill_exec_opts` — stale reask values |
+| **BerriAI/litellm** | [#53577](https://github.com/BerriAI/litellm/pull/53577) | `max_parallel_requests` counter expires, admits 2x traffic |
 
 ---
 
