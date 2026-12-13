@@ -27,7 +27,7 @@
 7   Actions     published on the GitHub Marketplace
 81  reviews     code reviews on others' PRs
 12  projects    shipped end-to-end — from RAG pipelines to multi-agent platforms
-86  commits     today alone (Dec 12) — repo improvements, CI, security policies, OSS fixes
+447 total       contributions this year — 137 on Dec 12 alone
 ```
 
 ---
