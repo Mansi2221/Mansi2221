@@ -50,6 +50,7 @@
 | **huggingface/transformers** | [#51783](https://github.com/huggingface/transformers/pull/51783) | Fix typos in code comments |
 | **huggingface/datasets** | [#9326](https://github.com/huggingface/datasets/pull/9326) | Fix typo in test comments |
 | **huggingface/accelerate** | [#4627](https://github.com/huggingface/accelerate/pull/4627) | Fix grammar in big model inference guide |
+| **stanfordnlp/dspy** | [#11098](https://github.com/stanfordnlp/dspy/pull/11098) | Preserve empty string instructions instead of replacing with default |
 | **stanfordnlp/dspy** | [#10992](https://github.com/stanfordnlp/dspy/pull/10992) | MCP tools no longer declare optional args as required |
 | **crewAIInc/crewAI** | [#10010](https://github.com/crewAIInc/crewAI/pull/10010) | Prevent catastrophic regex backtracking in output parser |
 | **guardrails-ai/guardrails** | [#1717](https://github.com/guardrails-ai/guardrails/pull/1717) | AsyncGuard missing `_fill_exec_opts` — stale reask values |
