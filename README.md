@@ -22,12 +22,11 @@
 ### At a Glance
 
 ```
-107 PRs        across vLLM · LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · HuggingFace · Qdrant · Instructor · Agno · Browser-Use · Guardrails · and more
+108 PRs        across vLLM · LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · HuggingFace · Qdrant · Instructor · Agno · Browser-Use · Guardrails · and more
 25  repos       contributed to in the AI/ML open source ecosystem
 7   Actions     published on the GitHub Marketplace
 81  reviews     code reviews on others' PRs
 12  projects    shipped end-to-end — from RAG pipelines to multi-agent platforms
-220+ today     contributions on Dec 12 alone — repo hardening, CI, security policies, OSS fixes
 ```
 
 ---
@@ -41,6 +40,7 @@
 | **vllm-project/vllm** | [#72124](https://github.com/vllm-project/vllm/pull/72124) | Beam search sets `finish_reason='length'` when max_tokens exhausted |
 | **agno-agi/agno** | [#12192](https://github.com/agno-agi/agno/pull/12192) | Forward MCP tool title and annotations to local Function |
 | **agno-agi/agno** | [#12191](https://github.com/agno-agi/agno/pull/12191) | Forward `base_url` to VoyageAI embedder clients |
+| **567-labs/instructor** | [#3225](https://github.com/567-labs/instructor/pull/3225) | Merge `system=` kwarg with history system messages in GenAI (v2) |
 | **567-labs/instructor** | [#3194](https://github.com/567-labs/instructor/pull/3194) | Merge `system=` kwarg with history system messages in GenAI |
 | **567-labs/instructor** | [#3193](https://github.com/567-labs/instructor/pull/3193) | Render Jinja context before converting messages in xAI |
 | **qdrant/qdrant-client** | [#1747](https://github.com/qdrant/qdrant-client/pull/1747)–[#1752](https://github.com/qdrant/qdrant-client/pull/1752) | 6 local-mode fixes — vector validation, gRPC auth, GeoPolygon, f32 precision |
