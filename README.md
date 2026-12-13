@@ -22,9 +22,9 @@
 ### At a Glance
 
 ```
-108 PRs        across vLLM · LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · HuggingFace · Qdrant · Instructor · Agno · Browser-Use · Guardrails · and more
+109 PRs        across vLLM · LlamaIndex · DSPy · CrewAI · LangChain · Pydantic · HuggingFace · Qdrant · Instructor · Agno · Browser-Use · Guardrails · and more
 25  repos       contributed to in the AI/ML open source ecosystem
-7   Actions     published on the GitHub Marketplace
+7   Actions     published on the GitHub Marketplace (all with unit tests and Dependabot)
 81  reviews     code reviews on others' PRs
 12  projects    shipped end-to-end — from RAG pipelines to multi-agent platforms
 ```
@@ -33,7 +33,7 @@
 
 ### Currently Active — Open PRs
 
-30 open PRs across major AI/ML infrastructure repos, with review feedback addressed:
+25 open PRs across major AI/ML infrastructure repos, with review feedback addressed:
 
 | Repo | PR | Fix |
 |------|-----|-----|
@@ -172,13 +172,15 @@ Permission-aware enterprise AI agent with ablation study. Role-based access cont
 I contribute to the AI infrastructure I deploy with — and review others' code too.
 
 <details>
-<summary><strong>107 PRs across 25 repos</strong> — click to expand full list</summary>
+<summary><strong>109 PRs across 25 repos</strong> — click to expand full list</summary>
 
 | Repo | Fix | PR |
 |------|-----|-----|
 | **vllm-project/vllm** | Set `finish_reason='length'` when offline beam search exhausts max_tokens | [#72124](https://github.com/vllm-project/vllm/pull/72124) |
 | **agno-agi/agno** | Forward MCP tool title and annotations to local Function | [#12192](https://github.com/agno-agi/agno/pull/12192) |
 | **agno-agi/agno** | Forward `base_url` to VoyageAI embedder clients | [#12191](https://github.com/agno-agi/agno/pull/12191) |
+| **567-labs/instructor** | Prefer fenced code block JSON over trailing bare tokens | [#3226](https://github.com/567-labs/instructor/pull/3226) |
+| **567-labs/instructor** | Merge `system=` kwarg with history system messages in GenAI (v2) | [#3225](https://github.com/567-labs/instructor/pull/3225) |
 | **567-labs/instructor** | Merge `system=` kwarg with history system messages in GenAI | [#3194](https://github.com/567-labs/instructor/pull/3194) |
 | **567-labs/instructor** | Render Jinja context before converting messages in xAI | [#3193](https://github.com/567-labs/instructor/pull/3193) |
 | **567-labs/instructor** | Fix "dependant" → "dependent" in task_planner example | [#3192](https://github.com/567-labs/instructor/pull/3192) |
