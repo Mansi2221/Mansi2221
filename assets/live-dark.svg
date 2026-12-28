@@ -9,9 +9,9 @@
 <text x="640" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1" fill="#58a6ff">VISITOR DEPLOYMENTS</text>
 <text x="1136" y="62" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#9198a1">0 total</text>
 <text x="64" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#9198a1">last shipped to</text>
-<text x="64" y="148" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25" font-weight="700" fill="#e6edf3">field-ai-deploy</text>
+<text x="64" y="148" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25" font-weight="700" fill="#e6edf3">workbot</text>
 <text x="64" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#9198a1">on</text>
-<text x="64" y="220" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25" font-weight="700" fill="#e6edf3">Dec 27, 2026</text>
+<text x="64" y="220" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25" font-weight="700" fill="#e6edf3">Dec 28, 2026</text>
 <text x="64" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#9198a1">open source PRs in review</text>
 <text x="64" y="292" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25" font-weight="700" fill="#e6edf3">61 across 14 projects</text>
 <text x="640" y="150" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25" font-weight="700" fill="#e6edf3">No deployments yet.</text>
