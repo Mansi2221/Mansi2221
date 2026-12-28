@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200">
+<defs>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .glow-pulse { opacity: 0.08 !important; animation: none !important; }
+    }
+
+    .grid-line { stroke: #e1e4e8; stroke-width: 0.5; }
+
+    .title-text {
+      font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      font-size: 36px; font-weight: 700; fill: #1f2328;
+      text-anchor: middle;
+    }
+    .subtitle-text {
+      font-family: 'Courier New', Consolas, monospace;
+      font-size: 14px; fill: #57606a;
+      text-anchor: middle;
+    }
+    .btn-bg {
+      fill: #f6f8fa; stroke: #58a6ff; stroke-width: 1.2; rx: 8;
+    }
+    .btn-label {
+      font-family: 'Courier New', Consolas, monospace;
+      font-size: 12px; fill: #58a6ff;
+      text-anchor: middle; dominant-baseline: central;
+      letter-spacing: 1.5px;
+    }
+    .btn-icon { fill: #58a6ff; }
+
+    .glow-pulse {
+      opacity: 0.06;
+      animation: glowBreathe 4s ease-in-out infinite;
+    }
+    @keyframes glowBreathe {
+      0%, 100% { opacity: 0.04; }
+      50% { opacity: 0.1; }
+    }
+  </style>
+  <filter id="text-glow">
+    <feGaussianBlur stdDeviation="12" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <radialGradient id="ambient-g">
+    <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.15"/>
+    <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<!-- Background -->
+<rect width="1200" height="200" fill="#ffffff"/>
+
+<!-- Grid -->
+<g opacity="0.4">
+  <line x1="0" y1="40" x2="1200" y2="40" class="grid-line"/>
+  <line x1="0" y1="80" x2="1200" y2="80" class="grid-line"/>
+  <line x1="0" y1="120" x2="1200" y2="120" class="grid-line"/>
+  <line x1="0" y1="160" x2="1200" y2="160" class="grid-line"/>
+  <line x1="40" y1="0" x2="40" y2="200" class="grid-line"/>
+  <line x1="80" y1="0" x2="80" y2="200" class="grid-line"/>
+  <line x1="120" y1="0" x2="120" y2="200" class="grid-line"/>
+  <line x1="160" y1="0" x2="160" y2="200" class="grid-line"/>
+  <line x1="200" y1="0" x2="200" y2="200" class="grid-line"/>
+  <line x1="240" y1="0" x2="240" y2="200" class="grid-line"/>
+  <line x1="280" y1="0" x2="280" y2="200" class="grid-line"/>
+  <line x1="320" y1="0" x2="320" y2="200" class="grid-line"/>
+  <line x1="360" y1="0" x2="360" y2="200" class="grid-line"/>
+  <line x1="400" y1="0" x2="400" y2="200" class="grid-line"/>
+  <line x1="440" y1="0" x2="440" y2="200" class="grid-line"/>
+  <line x1="480" y1="0" x2="480" y2="200" class="grid-line"/>
+  <line x1="520" y1="0" x2="520" y2="200" class="grid-line"/>
+  <line x1="560" y1="0" x2="560" y2="200" class="grid-line"/>
+  <line x1="600" y1="0" x2="600" y2="200" class="grid-line"/>
+  <line x1="640" y1="0" x2="640" y2="200" class="grid-line"/>
+  <line x1="680" y1="0" x2="680" y2="200" class="grid-line"/>
+  <line x1="720" y1="0" x2="720" y2="200" class="grid-line"/>
+  <line x1="760" y1="0" x2="760" y2="200" class="grid-line"/>
+  <line x1="800" y1="0" x2="800" y2="200" class="grid-line"/>
+  <line x1="840" y1="0" x2="840" y2="200" class="grid-line"/>
+  <line x1="880" y1="0" x2="880" y2="200" class="grid-line"/>
+  <line x1="920" y1="0" x2="920" y2="200" class="grid-line"/>
+  <line x1="960" y1="0" x2="960" y2="200" class="grid-line"/>
+  <line x1="1000" y1="0" x2="1000" y2="200" class="grid-line"/>
+  <line x1="1040" y1="0" x2="1040" y2="200" class="grid-line"/>
+  <line x1="1080" y1="0" x2="1080" y2="200" class="grid-line"/>
+  <line x1="1120" y1="0" x2="1120" y2="200" class="grid-line"/>
+  <line x1="1160" y1="0" x2="1160" y2="200" class="grid-line"/>
+</g>
+
+<!-- Top accent line -->
+<line x1="100" y1="10" x2="1100" y2="10" stroke="#58a6ff" stroke-width="1" opacity="0.3"/>
+
+<!-- Ambient glow behind text -->
+<ellipse cx="600" cy="70" rx="300" ry="60" fill="url(#ambient-g)" class="glow-pulse"/>
+
+<!-- Main text -->
+<text x="600" y="72" class="title-text">Your environment is next.</text>
+<text x="600" y="102" class="subtitle-text">Forward Deployed Engineer — ready to deploy</text>
+
+<!-- ===== Buttons ===== -->
+<!-- EMAIL -->
+<g transform="translate(370, 130)">
+  <rect x="0" y="0" width="140" height="42" class="btn-bg"/>
+  <!-- Envelope icon -->
+  <path d="M 30,15 L 42,22 L 54,15 M 28,13 L 56,13 L 56,31 L 28,31 Z" fill="none" stroke="#58a6ff" stroke-width="1.2" stroke-linejoin="round"/>
+  <text x="85" y="22" class="btn-label">EMAIL</text>
+</g>
+
+<!-- LINKEDIN -->
+<g transform="translate(530, 130)">
+  <rect x="0" y="0" width="140" height="42" class="btn-bg"/>
+  <text x="38" y="24" font-family="'Courier New', monospace" font-size="14" font-weight="bold" fill="#58a6ff" dominant-baseline="central">in</text>
+  <text x="85" y="22" class="btn-label">LINKEDIN</text>
+</g>
+
+<!-- PORTFOLIO -->
+<g transform="translate(690, 130)">
+  <rect x="0" y="0" width="140" height="42" class="btn-bg"/>
+  <!-- Arrow icon -->
+  <path d="M 32,25 L 44,17 L 44,22 L 54,22 L 54,28 L 44,28 L 44,33 Z" fill="#58a6ff"/>
+  <text x="90" y="22" class="btn-label">PORTFOLIO</text>
+</g>
+</svg>

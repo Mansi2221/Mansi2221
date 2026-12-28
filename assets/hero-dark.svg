@@ -1,0 +1,406 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
+<defs>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .typing-text { opacity: 1 !important; }
+      .node-glow { opacity: 0.8 !important; }
+      .packet { opacity: 0 !important; }
+      .status-deploying { opacity: 0 !important; }
+      .status-live { opacity: 1 !important; }
+      .hero-name { opacity: 1 !important; }
+      .hero-tagline { opacity: 1 !important; }
+      .cursor-blink { opacity: 0 !important; }
+    }
+
+    /* Grid pattern */
+    .grid-line { stroke: #1b1f27; stroke-width: 0.5; }
+
+    /* Terminal */
+    .term-bg { fill: #0d1117; stroke: #21262d; stroke-width: 1.5; rx: 8; }
+    .term-dot { r: 5; }
+    .term-text { font-family: 'Courier New', 'Consolas', monospace; font-size: 14px; fill: #8b949e; }
+    .term-cmd { fill: #58a6ff; }
+    .term-flag { fill: #7ee787; }
+    .term-val { fill: #e6edf3; }
+    .term-prompt { fill: #6e7681; }
+
+    /* Cursor blink */
+    .cursor-blink {
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Typing reveal */
+    .typing-line-1 { opacity: 0; animation: fadeIn 0.1s 0.8s forwards; }
+    .typing-line-2 { opacity: 0; animation: fadeIn 0.1s 1.4s forwards; }
+
+    /* Node base */
+    .node-base { fill: #0d1117; stroke: #21262d; stroke-width: 1.5; }
+    .node-label { font-family: 'Courier New', 'Consolas', monospace; font-size: 10px; fill: #484f58; text-anchor: middle; letter-spacing: 1.5px; }
+    .node-icon { font-family: 'Courier New', monospace; font-size: 18px; fill: #484f58; text-anchor: middle; }
+
+    /* Node activation glow */
+    .node-glow { opacity: 0; }
+    .node-1 .node-glow { animation: nodeActivate 0.4s 1.8s forwards; }
+    .node-2 .node-glow { animation: nodeActivate 0.4s 2.4s forwards; }
+    .node-3 .node-glow { animation: nodeActivate 0.4s 3.0s forwards; }
+    .node-4 .node-glow { animation: nodeActivate 0.4s 3.4s forwards; }
+    .node-5 .node-glow { animation: nodeActivate 0.4s 3.8s forwards; }
+    .node-6 .node-glow { animation: nodeActivate 0.4s 4.2s forwards; }
+
+    .node-1 .node-label, .node-1 .node-icon { animation: textActivate 0.4s 1.8s forwards; }
+    .node-2 .node-label, .node-2 .node-icon { animation: textActivate 0.4s 2.4s forwards; }
+    .node-3 .node-label, .node-3 .node-icon { animation: textActivate 0.4s 3.0s forwards; }
+    .node-4 .node-label, .node-4 .node-icon { animation: textActivate 0.4s 3.4s forwards; }
+    .node-5 .node-label, .node-5 .node-icon { animation: textActivate 0.4s 3.8s forwards; }
+    .node-6 .node-label, .node-6 .node-icon { animation: textActivate 0.4s 4.2s forwards; }
+
+    .node-1 .node-base { animation: borderActivate 0.4s 1.8s forwards; }
+    .node-2 .node-base { animation: borderActivate 0.4s 2.4s forwards; }
+    .node-3 .node-base { animation: borderActivate 0.4s 3.0s forwards; }
+    .node-4 .node-base { animation: borderActivate 0.4s 3.4s forwards; }
+    .node-5 .node-base { animation: borderActivate 0.4s 3.8s forwards; }
+    .node-6 .node-base { animation: borderActivate 0.4s 4.2s forwards; }
+
+    @keyframes nodeActivate {
+      0% { opacity: 0; }
+      50% { opacity: 1; }
+      100% { opacity: 0.6; }
+    }
+    @keyframes textActivate {
+      to { fill: #e6edf3; }
+    }
+    @keyframes borderActivate {
+      to { stroke: #58a6ff; }
+    }
+
+    /* PROD pulse */
+    .prod-pulse {
+      opacity: 0;
+      animation: prodPulse 2s 4.5s infinite;
+    }
+    @keyframes prodPulse {
+      0% { opacity: 0.4; r: 32; }
+      50% { opacity: 0; r: 50; }
+      100% { opacity: 0.4; r: 32; }
+    }
+
+    /* Packets traveling along paths */
+    .packet { opacity: 0; }
+    .packet-1 { animation: packetMove 0.6s 1.6s forwards; }
+    .packet-2 { animation: packetMove 0.6s 2.2s forwards; }
+    .packet-3 { animation: packetMove 0.6s 2.8s forwards; }
+    .packet-4 { animation: packetMove 0.6s 3.2s forwards; }
+    .packet-5 { animation: packetMove 0.6s 3.6s forwards; }
+    @keyframes packetMove {
+      0% { opacity: 0.9; offset-distance: 0%; }
+      100% { opacity: 0; offset-distance: 100%; }
+    }
+
+    /* Packet glow dots on paths */
+    .glow-dot { r: 3; fill: #58a6ff; }
+    .glow-outer { r: 8; fill: #58a6ff; opacity: 0.15; }
+
+    /* Connection lines */
+    .conn-line { stroke: #21262d; stroke-width: 1; fill: none; }
+    .conn-line-active { stroke: #58a6ff; stroke-width: 1.5; fill: none; opacity: 0; }
+    .conn-1 { animation: lineActivate 0.5s 1.8s forwards; }
+    .conn-2 { animation: lineActivate 0.5s 2.4s forwards; }
+    .conn-3 { animation: lineActivate 0.5s 3.0s forwards; }
+    .conn-4 { animation: lineActivate 0.5s 3.4s forwards; }
+    .conn-5 { animation: lineActivate 0.5s 3.8s forwards; }
+    @keyframes lineActivate {
+      to { opacity: 0.5; }
+    }
+
+    /* Status indicator */
+    .status-deploying {
+      opacity: 0;
+      animation: fadeIn 0.1s 1.6s forwards, fadeOut 0.1s 4.4s forwards;
+    }
+    .status-live {
+      opacity: 0;
+      animation: fadeIn 0.3s 4.4s forwards;
+    }
+    .status-dot-deploying {
+      fill: #d29922;
+      animation: blink 0.8s step-end infinite;
+    }
+    .status-dot-live {
+      fill: #3fb950;
+    }
+
+    /* Hero name reveal */
+    .hero-name {
+      opacity: 0;
+      animation: nameReveal 0.8s 4.8s forwards;
+    }
+    @keyframes nameReveal {
+      0% { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-tagline {
+      opacity: 0;
+      animation: fadeIn 0.6s 5.4s forwards;
+    }
+
+    /* Ambient floating particles */
+    .ambient-particle {
+      opacity: 0;
+      animation: ambientFloat 8s 6s infinite;
+    }
+    .ambient-particle:nth-child(2) { animation-delay: 7s; animation-duration: 10s; }
+    .ambient-particle:nth-child(3) { animation-delay: 8s; animation-duration: 12s; }
+    @keyframes ambientFloat {
+      0% { opacity: 0; transform: translateY(0); }
+      20% { opacity: 0.3; }
+      80% { opacity: 0.3; }
+      100% { opacity: 0; transform: translateY(-40px); }
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+    @keyframes fadeOut {
+      to { opacity: 0; }
+    }
+  </style>
+
+  <!-- Glow filter -->
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="4" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+  <filter id="glow-strong">
+    <feGaussianBlur stdDeviation="8" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+
+  <!-- Signal color gradient -->
+  <linearGradient id="signal-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#58a6ff"/>
+    <stop offset="100%" stop-color="#79c0ff"/>
+  </linearGradient>
+  <radialGradient id="node-glow-grad">
+    <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.3"/>
+    <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="prod-glow-grad">
+    <stop offset="0%" stop-color="#3fb950" stop-opacity="0.3"/>
+    <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<!-- Background -->
+<rect width="1200" height="560" fill="#0a0c10"/>
+
+<!-- Fine grid -->
+<g opacity="0.4">
+  <line x1="0" y1="0" x2="0" y2="560" class="grid-line"/>
+  <line x1="40" y1="0" x2="40" y2="560" class="grid-line"/>
+  <line x1="80" y1="0" x2="80" y2="560" class="grid-line"/>
+  <line x1="120" y1="0" x2="120" y2="560" class="grid-line"/>
+  <line x1="160" y1="0" x2="160" y2="560" class="grid-line"/>
+  <line x1="200" y1="0" x2="200" y2="560" class="grid-line"/>
+  <line x1="240" y1="0" x2="240" y2="560" class="grid-line"/>
+  <line x1="280" y1="0" x2="280" y2="560" class="grid-line"/>
+  <line x1="320" y1="0" x2="320" y2="560" class="grid-line"/>
+  <line x1="360" y1="0" x2="360" y2="560" class="grid-line"/>
+  <line x1="400" y1="0" x2="400" y2="560" class="grid-line"/>
+  <line x1="440" y1="0" x2="440" y2="560" class="grid-line"/>
+  <line x1="480" y1="0" x2="480" y2="560" class="grid-line"/>
+  <line x1="520" y1="0" x2="520" y2="560" class="grid-line"/>
+  <line x1="560" y1="0" x2="560" y2="560" class="grid-line"/>
+  <line x1="600" y1="0" x2="600" y2="560" class="grid-line"/>
+  <line x1="640" y1="0" x2="640" y2="560" class="grid-line"/>
+  <line x1="680" y1="0" x2="680" y2="560" class="grid-line"/>
+  <line x1="720" y1="0" x2="720" y2="560" class="grid-line"/>
+  <line x1="760" y1="0" x2="760" y2="560" class="grid-line"/>
+  <line x1="800" y1="0" x2="800" y2="560" class="grid-line"/>
+  <line x1="840" y1="0" x2="840" y2="560" class="grid-line"/>
+  <line x1="880" y1="0" x2="880" y2="560" class="grid-line"/>
+  <line x1="920" y1="0" x2="920" y2="560" class="grid-line"/>
+  <line x1="960" y1="0" x2="960" y2="560" class="grid-line"/>
+  <line x1="1000" y1="0" x2="1000" y2="560" class="grid-line"/>
+  <line x1="1040" y1="0" x2="1040" y2="560" class="grid-line"/>
+  <line x1="1080" y1="0" x2="1080" y2="560" class="grid-line"/>
+  <line x1="1120" y1="0" x2="1120" y2="560" class="grid-line"/>
+  <line x1="1160" y1="0" x2="1160" y2="560" class="grid-line"/>
+  <line x1="1200" y1="0" x2="1200" y2="560" class="grid-line"/>
+  <line x1="0" y1="40" x2="1200" y2="40" class="grid-line"/>
+  <line x1="0" y1="80" x2="1200" y2="80" class="grid-line"/>
+  <line x1="0" y1="120" x2="1200" y2="120" class="grid-line"/>
+  <line x1="0" y1="160" x2="1200" y2="160" class="grid-line"/>
+  <line x1="0" y1="200" x2="1200" y2="200" class="grid-line"/>
+  <line x1="0" y1="240" x2="1200" y2="240" class="grid-line"/>
+  <line x1="0" y1="280" x2="1200" y2="280" class="grid-line"/>
+  <line x1="0" y1="320" x2="1200" y2="320" class="grid-line"/>
+  <line x1="0" y1="360" x2="1200" y2="360" class="grid-line"/>
+  <line x1="0" y1="400" x2="1200" y2="400" class="grid-line"/>
+  <line x1="0" y1="440" x2="1200" y2="440" class="grid-line"/>
+  <line x1="0" y1="480" x2="1200" y2="480" class="grid-line"/>
+  <line x1="0" y1="520" x2="1200" y2="520" class="grid-line"/>
+</g>
+
+<!-- ==================== TERMINAL ==================== -->
+<g transform="translate(60, 30)">
+  <rect class="term-bg" width="440" height="88" rx="8"/>
+  <!-- Window dots -->
+  <circle cx="20" cy="16" r="5" fill="#f85149" opacity="0.8"/>
+  <circle cx="36" cy="16" r="5" fill="#d29922" opacity="0.8"/>
+  <circle cx="52" cy="16" r="5" fill="#3fb950" opacity="0.8"/>
+  <!-- Prompt -->
+  <text x="16" y="48" class="term-text">
+    <tspan class="term-prompt">$</tspan>
+    <tspan class="term-cmd" dx="8">fde deploy</tspan>
+    <tspan class="term-flag" dx="4">--engineer</tspan>
+    <tspan class="term-val" dx="4">mansi</tspan>
+  </text>
+  <text x="16" y="72" class="term-text typing-line-1">
+    <tspan dx="16" class="term-flag">--target</tspan>
+    <tspan class="term-val" dx="4">your-company</tspan>
+    <tspan class="cursor-blink" fill="#58a6ff">▎</tspan>
+  </text>
+</g>
+
+<!-- Status indicator -->
+<g transform="translate(540, 42)">
+  <g class="status-deploying">
+    <circle cx="0" cy="0" r="4" class="status-dot-deploying"/>
+    <text x="12" y="4" font-family="'Courier New', monospace" font-size="12" fill="#d29922" letter-spacing="1">DEPLOYING</text>
+  </g>
+  <g class="status-live">
+    <circle cx="0" cy="0" r="4" class="status-dot-live"/>
+    <text x="12" y="4" font-family="'Courier New', monospace" font-size="12" fill="#3fb950" font-weight="bold" letter-spacing="1">LIVE</text>
+  </g>
+</g>
+
+<!-- ==================== CONNECTION PATHS ==================== -->
+<!-- Curved paths between nodes -->
+<path d="M 190 240 Q 260 180 330 210" class="conn-line"/>
+<path d="M 190 240 Q 260 180 330 210" class="conn-line-active conn-1"/>
+
+<path d="M 390 210 Q 460 260 530 240" class="conn-line"/>
+<path d="M 390 210 Q 460 260 530 240" class="conn-line-active conn-2"/>
+
+<path d="M 590 240 Q 660 190 730 220" class="conn-line"/>
+<path d="M 590 240 Q 660 190 730 220" class="conn-line-active conn-3"/>
+
+<path d="M 790 220 Q 860 270 930 250" class="conn-line"/>
+<path d="M 790 220 Q 860 270 930 250" class="conn-line-active conn-4"/>
+
+<path d="M 990 250 Q 1030 230 1070 240" class="conn-line"/>
+<path d="M 990 250 Q 1030 230 1070 240" class="conn-line-active conn-5"/>
+
+<!-- ==================== TRAVELING PACKETS ==================== -->
+<g filter="url(#glow)">
+  <circle class="glow-dot packet packet-1" r="3" fill="#58a6ff">
+    <animateMotion dur="0.6s" begin="1.6s" fill="freeze" path="M 190 240 Q 260 180 330 210"/>
+  </circle>
+  <circle class="glow-dot packet packet-2" r="3" fill="#58a6ff">
+    <animateMotion dur="0.6s" begin="2.2s" fill="freeze" path="M 390 210 Q 460 260 530 240"/>
+  </circle>
+  <circle class="glow-dot packet packet-3" r="3" fill="#58a6ff">
+    <animateMotion dur="0.6s" begin="2.8s" fill="freeze" path="M 590 240 Q 660 190 730 220"/>
+  </circle>
+  <circle class="glow-dot packet packet-4" r="3" fill="#58a6ff">
+    <animateMotion dur="0.6s" begin="3.2s" fill="freeze" path="M 790 220 Q 860 270 930 250"/>
+  </circle>
+  <circle class="glow-dot packet packet-5" r="3" fill="#58a6ff">
+    <animateMotion dur="0.6s" begin="3.6s" fill="freeze" path="M 990 250 Q 1030 230 1070 240"/>
+  </circle>
+</g>
+
+<!-- ==================== NODES ==================== -->
+
+<!-- Node 1: LAPTOP -->
+<g class="node-1" transform="translate(160, 215)">
+  <circle cx="0" cy="25" r="40" fill="url(#node-glow-grad)" class="node-glow"/>
+  <rect x="-30" y="0" width="60" height="50" rx="6" class="node-base"/>
+  <text x="0" y="22" class="node-icon">⌘</text>
+  <text x="0" y="70" class="node-label">LAPTOP</text>
+</g>
+
+<!-- Node 2: VPC -->
+<g class="node-2" transform="translate(360, 185)">
+  <circle cx="0" cy="25" r="40" fill="url(#node-glow-grad)" class="node-glow"/>
+  <rect x="-30" y="0" width="60" height="50" rx="6" class="node-base"/>
+  <text x="0" y="22" class="node-icon">☁</text>
+  <text x="0" y="70" class="node-label">VPC</text>
+</g>
+
+<!-- Node 3: RAG -->
+<g class="node-3" transform="translate(560, 215)">
+  <circle cx="0" cy="25" r="40" fill="url(#node-glow-grad)" class="node-glow"/>
+  <rect x="-30" y="0" width="60" height="50" rx="6" class="node-base"/>
+  <text x="0" y="24" class="node-icon">◈</text>
+  <text x="0" y="70" class="node-label">RAG</text>
+</g>
+
+<!-- Node 4: AGENTS -->
+<g class="node-4" transform="translate(760, 195)">
+  <circle cx="0" cy="25" r="40" fill="url(#node-glow-grad)" class="node-glow"/>
+  <rect x="-30" y="0" width="60" height="50" rx="6" class="node-base"/>
+  <text x="0" y="24" class="node-icon">◉</text>
+  <text x="0" y="70" class="node-label">AGENTS</text>
+</g>
+
+<!-- Node 5: GUARDRAILS -->
+<g class="node-5" transform="translate(960, 225)">
+  <circle cx="0" cy="25" r="40" fill="url(#node-glow-grad)" class="node-glow"/>
+  <rect x="-30" y="0" width="60" height="50" rx="6" class="node-base"/>
+  <text x="0" y="24" class="node-icon">⊘</text>
+  <text x="0" y="70" class="node-label">GUARD</text>
+</g>
+
+<!-- Node 6: PROD -->
+<g class="node-6" transform="translate(1100, 215)">
+  <!-- Prod pulse ring -->
+  <circle cx="0" cy="25" r="32" fill="none" stroke="#3fb950" stroke-width="1.5" class="prod-pulse"/>
+  <circle cx="0" cy="25" r="40" fill="url(#prod-glow-grad)" class="node-glow"/>
+  <rect x="-30" y="0" width="60" height="50" rx="6" class="node-base"/>
+  <text x="0" y="24" class="node-icon">●</text>
+  <text x="0" y="70" class="node-label" style="fill: #484f58">PROD</text>
+</g>
+
+<!-- ==================== HERO TEXT ==================== -->
+<g class="hero-name" transform="translate(600, 400)">
+  <text x="0" y="0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="56" font-weight="800" fill="#e6edf3" letter-spacing="-1">
+    Mansi Patil
+  </text>
+</g>
+
+<g class="hero-tagline" transform="translate(600, 445)">
+  <text x="0" y="0" text-anchor="middle" font-family="'Courier New', 'Consolas', monospace" font-size="16" fill="#8b949e" letter-spacing="0.5">
+    I ship AI into places it has never run before.
+  </text>
+</g>
+
+<!-- Thin accent line under tagline -->
+<line x1="400" y1="470" x2="800" y2="470" stroke="#58a6ff" stroke-width="1" opacity="0" class="hero-tagline"/>
+
+<!-- ==================== AMBIENT PARTICLES ==================== -->
+<g opacity="0.15">
+  <circle cx="200" cy="400" r="1.5" fill="#58a6ff" class="ambient-particle"/>
+  <circle cx="800" cy="380" r="1" fill="#58a6ff" class="ambient-particle"/>
+  <circle cx="500" cy="420" r="1.5" fill="#58a6ff" class="ambient-particle"/>
+  <circle cx="1000" cy="390" r="1" fill="#58a6ff" class="ambient-particle"/>
+  <circle cx="350" cy="440" r="1" fill="#58a6ff" class="ambient-particle"/>
+  <circle cx="700" cy="350" r="1.5" fill="#58a6ff" class="ambient-particle"/>
+</g>
+
+<!-- Corner coordinates (ambient detail) -->
+<text x="16" y="548" font-family="'Courier New', monospace" font-size="9" fill="#21262d" letter-spacing="1">48.2°N 16.4°E</text>
+<text x="1080" y="548" font-family="'Courier New', monospace" font-size="9" fill="#21262d" letter-spacing="1">SYS:NOMINAL</text>
+
+</svg>

@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320">
+<defs>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .req-dot { opacity: 0 !important; animation: none !important; }
+      .counter-final { opacity: 1 !important; }
+      .counter-anim { opacity: 0 !important; }
+      .gate-pulse { animation: none !important; opacity: 0.3 !important; }
+    }
+    .grid-line { stroke: #e1e4e8; stroke-width: 0.5; }
+    .card-border { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.5; rx: 8; }
+    .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #1f2328; }
+    .subtitle { font-family: 'Courier New', monospace; font-size: 11px; fill: #57606a; letter-spacing: 0.5px; }
+    .label { font-family: 'Courier New', monospace; font-size: 10px; fill: #57606a; letter-spacing: 1px; }
+    .counter-text { font-family: 'Courier New', monospace; font-size: 13px; }
+    .gate-line { stroke: #58a6ff; stroke-width: 2; stroke-dasharray: 6 4; }
+    .gate-label { font-family: 'Courier New', monospace; font-size: 9px; fill: #58a6ff; letter-spacing: 1.5px; text-anchor: middle; }
+
+    /* Gate pulse */
+    .gate-pulse { opacity: 0.15; animation: gatePulse 3s infinite; }
+    @keyframes gatePulse {
+      0%, 100% { opacity: 0.1; }
+      50% { opacity: 0.25; }
+    }
+
+    /* Request dots - allowed (pass through) */
+    .req-allow {
+      opacity: 0;
+      animation: reqAllow 2.5s forwards;
+    }
+    .req-allow-1 { animation-delay: 0.5s; }
+    .req-allow-2 { animation-delay: 1.2s; }
+    .req-allow-3 { animation-delay: 1.8s; }
+    .req-allow-4 { animation-delay: 2.6s; }
+    .req-allow-5 { animation-delay: 3.3s; }
+    .req-allow-6 { animation-delay: 0.9s; }
+    .req-allow-7 { animation-delay: 2.1s; }
+    .req-allow-8 { animation-delay: 3.8s; }
+    .req-allow-9 { animation-delay: 4.2s; }
+    .req-allow-10 { animation-delay: 4.8s; }
+    .req-allow-11 { animation-delay: 5.3s; }
+    .req-allow-12 { animation-delay: 5.8s; }
+    @keyframes reqAllow {
+      0% { opacity: 0.8; cx: 80; fill: #57606a; }
+      35% { opacity: 1; cx: 260; fill: #57606a; }
+      45% { fill: #3fb950; }
+      55% { opacity: 1; cx: 290; fill: #3fb950; }
+      100% { opacity: 0.3; cx: 460; fill: #3fb950; }
+    }
+
+    /* Request dots - blocked (bounce back) */
+    .req-block {
+      opacity: 0;
+      animation: reqBlock 2s forwards;
+    }
+    .req-block-1 { animation-delay: 1.5s; }
+    .req-block-2 { animation-delay: 3.0s; }
+    .req-block-3 { animation-delay: 4.5s; }
+    .req-block-4 { animation-delay: 5.5s; }
+    @keyframes reqBlock {
+      0% { opacity: 0.8; cx: 80; fill: #57606a; }
+      40% { opacity: 1; cx: 255; fill: #57606a; }
+      50% { fill: #f85149; cx: 260; }
+      60% { fill: #f85149; cx: 250; }
+      100% { opacity: 0; cx: 80; fill: #f85149; }
+    }
+
+    /* Counter animation */
+    .counter-final { opacity: 0; animation: fadeIn 0.3s 6.5s forwards; }
+    .counter-anim { opacity: 0; }
+    .ca-1 { animation: counterFlash 0.3s 1.0s forwards; }
+    .ca-2 { animation: counterFlash 0.3s 1.5s forwards; }
+    .ca-3 { animation: counterFlash 0.3s 2.0s forwards; }
+    .ca-4 { animation: counterFlash 0.3s 2.5s forwards; }
+    .ca-5 { animation: counterFlash 0.3s 3.0s forwards; }
+    .ca-6 { animation: counterFlash 0.3s 3.5s forwards; }
+    .ca-7 { animation: counterFlash 0.3s 4.0s forwards; }
+    .ca-8 { animation: counterFlash 0.3s 4.5s forwards; }
+    .ca-9 { animation: counterFlash 0.3s 5.0s forwards; }
+    .ca-10 { animation: counterFlash 0.3s 5.5s forwards; }
+    .ca-11 { animation: counterFlash 0.3s 6.0s forwards; }
+
+    @keyframes counterFlash { 0% { opacity: 0; } 50% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes fadeIn { to { opacity: 1; } }
+  </style>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="gate-grad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.15"/>
+    <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+
+<!-- Background -->
+<rect width="560" height="320" fill="#ffffff" rx="8"/>
+<rect x="1" y="1" width="558" height="318" fill="none" stroke="#d0d7de" stroke-width="1" rx="8"/>
+
+<!-- Grid -->
+<g opacity="0.4">
+  <line x1="40" y1="0" x2="40" y2="320" class="grid-line"/><line x1="80" y1="0" x2="80" y2="320" class="grid-line"/>
+  <line x1="120" y1="0" x2="120" y2="320" class="grid-line"/><line x1="160" y1="0" x2="160" y2="320" class="grid-line"/>
+  <line x1="200" y1="0" x2="200" y2="320" class="grid-line"/><line x1="240" y1="0" x2="240" y2="320" class="grid-line"/>
+  <line x1="280" y1="0" x2="280" y2="320" class="grid-line"/><line x1="320" y1="0" x2="320" y2="320" class="grid-line"/>
+  <line x1="360" y1="0" x2="360" y2="320" class="grid-line"/><line x1="400" y1="0" x2="400" y2="320" class="grid-line"/>
+  <line x1="440" y1="0" x2="440" y2="320" class="grid-line"/><line x1="480" y1="0" x2="480" y2="320" class="grid-line"/>
+  <line x1="520" y1="0" x2="520" y2="320" class="grid-line"/>
+  <line x1="0" y1="40" x2="560" y2="40" class="grid-line"/><line x1="0" y1="80" x2="560" y2="80" class="grid-line"/>
+  <line x1="0" y1="120" x2="560" y2="120" class="grid-line"/><line x1="0" y1="160" x2="560" y2="160" class="grid-line"/>
+  <line x1="0" y1="200" x2="560" y2="200" class="grid-line"/><line x1="0" y1="240" x2="560" y2="240" class="grid-line"/>
+  <line x1="0" y1="280" x2="560" y2="280" class="grid-line"/>
+</g>
+
+<!-- Title -->
+<text x="30" y="38" class="title">keystone</text>
+<text x="30" y="56" class="subtitle">enterprise AI agent · permission gate · eval harness</text>
+
+<!-- Gate line -->
+<rect x="265" y="75" width="10" height="185" fill="url(#gate-grad)" class="gate-pulse"/>
+<line x1="270" y1="75" x2="270" y2="260" class="gate-line" filter="url(#glow)"/>
+<text x="270" y="272" class="gate-label">PERMISSION GATE</text>
+
+<!-- Labels -->
+<text x="80" y="88" class="label">REQUESTS</text>
+<text x="400" y="88" class="label">AUTHORIZED</text>
+
+<!-- Request dots - allowed (various y positions) -->
+<circle cy="115" r="4" class="req-dot req-allow req-allow-1"/>
+<circle cy="135" r="4" class="req-dot req-allow req-allow-2"/>
+<circle cy="155" r="4" class="req-dot req-allow req-allow-3"/>
+<circle cy="175" r="4" class="req-dot req-allow req-allow-4"/>
+<circle cy="195" r="4" class="req-dot req-allow req-allow-5"/>
+<circle cy="130" r="4" class="req-dot req-allow req-allow-6"/>
+<circle cy="165" r="4" class="req-dot req-allow req-allow-7"/>
+<circle cy="210" r="4" class="req-dot req-allow req-allow-8"/>
+<circle cy="145" r="4" class="req-dot req-allow req-allow-9"/>
+<circle cy="185" r="4" class="req-dot req-allow req-allow-10"/>
+<circle cy="120" r="4" class="req-dot req-allow req-allow-11"/>
+<circle cy="225" r="4" class="req-dot req-allow req-allow-12"/>
+
+<!-- Request dots - blocked -->
+<circle cy="150" r="4" class="req-dot req-block req-block-1"/>
+<circle cy="200" r="4" class="req-dot req-block req-block-2"/>
+<circle cy="125" r="4" class="req-dot req-block req-block-3"/>
+<circle cy="240" r="4" class="req-dot req-block req-block-4"/>
+
+<!-- Counter -->
+<g transform="translate(30, 295)">
+  <!-- Animated intermediate states -->
+  <text x="0" y="0" class="counter-text counter-anim ca-1"><tspan fill="#3fb950">ALLOWED: 1</tspan>  <tspan fill="#f85149">BLOCKED: 0</tspan></text>
+  <text x="0" y="0" class="counter-text counter-anim ca-2"><tspan fill="#3fb950">ALLOWED: 2</tspan>  <tspan fill="#f85149">BLOCKED: 1</tspan></text>
+  <text x="0" y="0" class="counter-text counter-anim ca-3"><tspan fill="#3fb950">ALLOWED: 4</tspan>  <tspan fill="#f85149">BLOCKED: 1</tspan></text>
+  <text x="0" y="0" class="counter-text counter-anim ca-4"><tspan fill="#3fb950">ALLOWED: 5</tspan>  <tspan fill="#f85149">BLOCKED: 1</tspan></text>
+  <text x="0" y="0" class="counter-text counter-anim ca-5"><tspan fill="#3fb950">ALLOWED: 6</tspan>  <tspan fill="#f85149">BLOCKED: 2</tspan></text>
+  <text x="0" y="0" class="counter-text counter-anim ca-6"><tspan fill="#3fb950">ALLOWED: 7</tspan>  <tspan fill="#f85149">BLOCKED: 2</tspan></text>
+  <text x="0" y="0" class="counter-text counter-anim ca-7"><tspan fill="#3fb950">ALLOWED: 8</tspan>  <tspan fill="#f85149">BLOCKED: 2</tspan></text>
+  <text x="0" y="0" class="counter-text counter-anim ca-8"><tspan fill="#3fb950">ALLOWED: 9</tspan>  <tspan fill="#f85149">BLOCKED: 3</tspan></text>
+  <text x="0" y="0" class="counter-text counter-anim ca-9"><tspan fill="#3fb950">ALLOWED: 10</tspan>  <tspan fill="#f85149">BLOCKED: 3</tspan></text>
+  <text x="0" y="0" class="counter-text counter-anim ca-10"><tspan fill="#3fb950">ALLOWED: 11</tspan>  <tspan fill="#f85149">BLOCKED: 4</tspan></text>
+  <text x="0" y="0" class="counter-text counter-anim ca-11"><tspan fill="#3fb950">ALLOWED: 11</tspan>  <tspan fill="#f85149">BLOCKED: 4</tspan></text>
+  <!-- Final state -->
+  <text x="0" y="0" class="counter-text counter-final"><tspan fill="#3fb950">ALLOWED: 12</tspan>  <tspan fill="#f85149">BLOCKED: 4</tspan></text>
+</g>
+
+<!-- Corner detail -->
+<text x="460" y="308" font-family="'Courier New', monospace" font-size="9" fill="#d0d7de" letter-spacing="1">AUTH:ACTIVE</text>
+</svg>
