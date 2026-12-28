@@ -12,30 +12,30 @@
       .scan-line { opacity: 0 !important; }
     }
     .grid-line { stroke: #e1e4e8; stroke-width: 0.5; }
-    .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #1f2328; }
-    .subtitle { font-family: 'Courier New', monospace; font-size: 11px; fill: #57606a; letter-spacing: 0.5px; }
-    .label { font-family: 'Courier New', monospace; font-size: 10px; fill: #57606a; letter-spacing: 1px; }
-    .mono { font-family: 'Courier New', monospace; }
-    .bar-label { font-family: 'Courier New', monospace; font-size: 13px; fill: #57606a; }
+    .title { font-family: system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 700; fill: #1f2328; }
+    .subtitle { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; fill: #57606a; letter-spacing: 0.5px; }
+    .label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; fill: #57606a; letter-spacing: 1px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .bar-label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; fill: #57606a; }
     .bar-bg { fill: #f0f2f5; stroke: #d0d7de; stroke-width: 1; rx: 4; }
 
     /* Bar fills */
     .bar-fill { rx: 3; }
     .bar-accuracy {
       fill: #58a6ff; width: 0;
-      animation: fillAccuracy 1.2s 0.8s forwards;
+      animation: L0 10s infinite;
     }
     .bar-latency {
       fill: #58a6ff; width: 0;
-      animation: fillLatency 1.2s 1.4s forwards;
+      animation: L1 10s infinite;
     }
     .bar-safety {
       fill: #3fb950; width: 0;
-      animation: fillSafety 1.2s 2.0s forwards;
+      animation: L2 10s infinite;
     }
     .bar-cost {
       fill: #58a6ff; width: 0;
-      animation: fillCost 1.2s 2.6s forwards;
+      animation: L3 10s infinite;
     }
     @keyframes fillAccuracy { 0% { width: 0; } 100% { width: 282px; } }
     @keyframes fillLatency { 0% { width: 0; } 100% { width: 261px; } }
@@ -44,14 +44,14 @@
 
     /* Score text fade in */
     .score-text { opacity: 0; }
-    .score-1 { animation: fadeIn 0.3s 1.8s forwards; }
-    .score-2 { animation: fadeIn 0.3s 2.4s forwards; }
-    .score-3 { animation: fadeIn 0.3s 3.0s forwards; }
-    .score-4 { animation: fadeIn 0.3s 3.6s forwards; }
+    .score-1 { animation: L4 10s infinite; }
+    .score-2 { animation: L5 10s infinite; }
+    .score-3 { animation: L6 10s infinite; }
+    .score-4 { animation: L7 10s infinite; }
     @keyframes fadeIn { to { opacity: 1; } }
 
     /* Eval status */
-    .eval-status { opacity: 0; animation: fadeIn 0.3s 4.0s forwards; }
+    .eval-status { opacity: 0; animation: L8 10s infinite; }
     .eval-pulse {
       opacity: 0;
       animation: evalGlow 2s 4.5s infinite;
@@ -64,14 +64,24 @@
     /* Scanning line across bars */
     .scan-line {
       opacity: 0;
-      animation: scanMove 3.5s 0.6s forwards;
+      animation: L9 10s infinite;
     }
     @keyframes scanMove {
       0% { opacity: 0.4; transform: translateX(0); }
       90% { opacity: 0.2; transform: translateX(300px); }
       100% { opacity: 0; transform: translateX(300px); }
     }
-  </style>
+  @keyframes L0{0%,8.0%{width: 0}20.0%{width: 282px}100%{width: 282px}}
+@keyframes L1{0%,14.0%{width: 0}26.0%{width: 261px}100%{width: 261px}}
+@keyframes L2{0%,20.0%{width: 0}32.0%{width: 294px}100%{width: 294px}}
+@keyframes L3{0%,26.0%{width: 0}38.0%{width: 273px}100%{width: 273px}}
+@keyframes L4{0%,18.0%{opacity:0}21.0%{opacity: 1}100%{opacity: 1}}
+@keyframes L5{0%,24.0%{opacity:0}27.0%{opacity: 1}100%{opacity: 1}}
+@keyframes L6{0%,30.0%{opacity:0}33.0%{opacity: 1}100%{opacity: 1}}
+@keyframes L7{0%,36.0%{opacity:0}39.0%{opacity: 1}100%{opacity: 1}}
+@keyframes L8{0%,40.0%{opacity:0}43.0%{opacity: 1}100%{opacity: 1}}
+@keyframes L9{0%,6.0%{opacity:0;transform:translateX(0)}37.5%{opacity: 0.2; transform: translateX(300px)}41.0%{opacity: 0; transform: translateX(300px)}100%{opacity: 0; transform: translateX(300px)}}
+</style>
 </defs>
 
 <!-- Background -->
@@ -105,25 +115,25 @@
 <text x="30" y="125" class="bar-label">accuracy</text>
 <rect x="130" y="110" width="300" height="20" class="bar-bg"/>
 <rect x="132" y="112" height="16" class="bar-fill bar-accuracy"/>
-<text x="440" y="125" class="mono score-text score-1" font-size="14" fill="#58a6ff" font-weight="bold">94%</text>
+<text x="440" y="125" class="mono score-text score-1" font-size="14" fill="#58a6ff" font-weight="bold">pass</text>
 
 <!-- Bar 2: latency -->
 <text x="30" y="170" class="bar-label">latency</text>
 <rect x="130" y="155" width="300" height="20" class="bar-bg"/>
 <rect x="132" y="157" height="16" class="bar-fill bar-latency"/>
-<text x="440" y="170" class="mono score-text score-2" font-size="14" fill="#58a6ff" font-weight="bold">87%</text>
+<text x="440" y="170" class="mono score-text score-2" font-size="14" fill="#58a6ff" font-weight="bold">pass</text>
 
 <!-- Bar 3: safety -->
 <text x="30" y="215" class="bar-label">safety</text>
 <rect x="130" y="200" width="300" height="20" class="bar-bg"/>
 <rect x="132" y="202" height="16" class="bar-fill bar-safety"/>
-<text x="440" y="215" class="mono score-text score-3" font-size="14" fill="#3fb950" font-weight="bold">98%</text>
+<text x="440" y="215" class="mono score-text score-3" font-size="14" fill="#3fb950" font-weight="bold">pass</text>
 
 <!-- Bar 4: cost -->
 <text x="30" y="260" class="bar-label">cost</text>
 <rect x="130" y="245" width="300" height="20" class="bar-bg"/>
 <rect x="132" y="247" height="16" class="bar-fill bar-cost"/>
-<text x="440" y="260" class="mono score-text score-4" font-size="14" fill="#58a6ff" font-weight="bold">91%</text>
+<text x="440" y="260" class="mono score-text score-4" font-size="14" fill="#58a6ff" font-weight="bold">pass</text>
 
 <!-- Scan line effect -->
 <rect x="130" y="108" width="2" height="160" fill="#58a6ff" opacity="0.3" class="scan-line" rx="1"/>
@@ -132,9 +142,8 @@
 <g class="eval-status" transform="translate(30, 295)">
   <circle cx="6" cy="-4" r="10" fill="#3fb950" class="eval-pulse"/>
   <circle cx="6" cy="-4" r="4" fill="#3fb950"/>
-  <text x="16" y="0" class="mono" font-size="13" fill="#3fb950" font-weight="bold" letter-spacing="0.5">EVAL COMPLETE · ALL PASS</text>
+  <text x="24" y="0" class="mono" font-size="13" fill="#3fb950" font-weight="bold" letter-spacing="0.5">EVAL COMPLETE · ALL PASS</text>
 </g>
 
-<!-- Corner detail -->
-<text x="430" y="308" font-family="'Courier New', monospace" font-size="9" fill="#d0d7de" letter-spacing="1">EVAL:NOMINAL</text>
+
 </svg>

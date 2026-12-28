@@ -2,10 +2,10 @@
 <defs>
   <style>
     @media (prefers-reduced-motion: reduce) {
-      .container-box { opacity: 1 !important; transform: none !important; animation: none !important; }
-      .c1 { transform: translate(340px, 100px) !important; }
-      .c2 { transform: translate(340px, 150px) !important; }
-      .c3 { transform: translate(340px, 200px) !important; }
+      .container-box { opacity: 1 !important; animation: none !important; }
+      .c1 { transform: translate(340px, 0) !important; }
+      .c2 { transform: translate(340px, 0) !important; }
+      .c3 { transform: translate(340px, 0) !important; }
       .c1 rect, .c2 rect, .c3 rect { stroke: #3fb950 !important; }
       .c1 text, .c2 text, .c3 text { fill: #3fb950 !important; }
       .dock-light { opacity: 1 !important; fill: #3fb950 !important; }
@@ -13,10 +13,10 @@
       .progress-label { opacity: 1 !important; }
     }
     .grid-line { stroke: #e1e4e8; stroke-width: 0.5; }
-    .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #1f2328; }
-    .subtitle { font-family: 'Courier New', monospace; font-size: 11px; fill: #57606a; letter-spacing: 0.5px; }
-    .label { font-family: 'Courier New', monospace; font-size: 10px; fill: #57606a; letter-spacing: 1px; }
-    .mono { font-family: 'Courier New', monospace; }
+    .title { font-family: system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 700; fill: #1f2328; }
+    .subtitle { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; fill: #57606a; letter-spacing: 0.5px; }
+    .label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; fill: #57606a; letter-spacing: 1px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 
     /* Rack structure */
     .rack { fill: none; stroke: #d0d7de; stroke-width: 1.5; }
@@ -24,9 +24,9 @@
 
     /* Container boxes sliding in */
     .container-box { opacity: 0; }
-    .c1 { animation: slideIn 1.5s 0.8s forwards; }
-    .c2 { animation: slideIn 1.5s 2.0s forwards; }
-    .c3 { animation: slideIn 1.5s 3.2s forwards; }
+    .c1 { animation: L0 10s infinite; }
+    .c2 { animation: L1 10s infinite; }
+    .c3 { animation: L2 10s infinite; }
     @keyframes slideIn {
       0% { opacity: 0.8; transform: translate(40px, 0); }
       70% { opacity: 1; transform: translate(340px, 0); }
@@ -35,20 +35,20 @@
     }
 
     /* Container lights up green on dock */
-    .c1 rect { stroke: #58a6ff; animation: dockGreen 0.3s 2.1s forwards; }
-    .c2 rect { stroke: #58a6ff; animation: dockGreen 0.3s 3.3s forwards; }
-    .c3 rect { stroke: #58a6ff; animation: dockGreen 0.3s 4.5s forwards; }
-    .c1 text { fill: #58a6ff; animation: textGreen 0.3s 2.1s forwards; }
-    .c2 text { fill: #58a6ff; animation: textGreen 0.3s 3.3s forwards; }
-    .c3 text { fill: #58a6ff; animation: textGreen 0.3s 4.5s forwards; }
+    .c1 rect { stroke: #58a6ff; animation: L3 10s infinite; }
+    .c2 rect { stroke: #58a6ff; animation: L4 10s infinite; }
+    .c3 rect { stroke: #58a6ff; animation: L5 10s infinite; }
+    .c1 text { fill: #58a6ff; animation: L6 10s infinite; }
+    .c2 text { fill: #58a6ff; animation: L7 10s infinite; }
+    .c3 text { fill: #58a6ff; animation: L8 10s infinite; }
     @keyframes dockGreen { to { stroke: #3fb950; } }
     @keyframes textGreen { to { fill: #3fb950; } }
 
     /* Dock indicator lights */
     .dock-light { opacity: 0.2; fill: #d0d7de; }
-    .dl-1 { animation: lightOn 0.3s 2.1s forwards; }
-    .dl-2 { animation: lightOn 0.3s 3.3s forwards; }
-    .dl-3 { animation: lightOn 0.3s 4.5s forwards; }
+    .dl-1 { animation: L9 10s infinite; }
+    .dl-2 { animation: L10 10s infinite; }
+    .dl-3 { animation: L11 10s infinite; }
     @keyframes lightOn { to { opacity: 1; fill: #3fb950; } }
 
     /* Progress bar */
@@ -56,7 +56,7 @@
     .progress-fill {
       fill: #58a6ff; rx: 3;
       width: 0;
-      animation: fillBar 4s 1.5s forwards;
+      animation: L12 10s infinite;
     }
     @keyframes fillBar {
       0% { width: 0; }
@@ -66,10 +66,24 @@
     }
     .progress-label {
       opacity: 0;
-      animation: fadeIn 0.3s 5.2s forwards;
+      animation: L13 10s infinite;
     }
     @keyframes fadeIn { to { opacity: 1; } }
-  </style>
+  @keyframes L0{0%,8.0%{opacity: 0.8; transform: translate(40px, 0)}18.5%{opacity: 1; transform: translate(340px, 0)}20.0%{transform: translate(336px, 0)}23.0%{opacity: 1; transform: translate(340px, 0)}100%{opacity: 1; transform: translate(340px, 0)}}
+@keyframes L1{0%,20.0%{opacity: 0.8; transform: translate(40px, 0)}30.5%{opacity: 1; transform: translate(340px, 0)}32.0%{transform: translate(336px, 0)}35.0%{opacity: 1; transform: translate(340px, 0)}100%{opacity: 1; transform: translate(340px, 0)}}
+@keyframes L2{0%,32.0%{opacity: 0.8; transform: translate(40px, 0)}42.5%{opacity: 1; transform: translate(340px, 0)}44.0%{transform: translate(336px, 0)}47.0%{opacity: 1; transform: translate(340px, 0)}100%{opacity: 1; transform: translate(340px, 0)}}
+@keyframes L3{0%,21.0%{stroke:#58a6ff}24.0%{stroke: #3fb950}100%{stroke: #3fb950}}
+@keyframes L4{0%,33.0%{stroke:#58a6ff}36.0%{stroke: #3fb950}100%{stroke: #3fb950}}
+@keyframes L5{0%,45.0%{stroke:#58a6ff}48.0%{stroke: #3fb950}100%{stroke: #3fb950}}
+@keyframes L6{0%,21.0%{fill:#58a6ff}24.0%{fill: #3fb950}100%{fill: #3fb950}}
+@keyframes L7{0%,33.0%{fill:#58a6ff}36.0%{fill: #3fb950}100%{fill: #3fb950}}
+@keyframes L8{0%,45.0%{fill:#58a6ff}48.0%{fill: #3fb950}100%{fill: #3fb950}}
+@keyframes L9{0%,21.0%{opacity:.2;fill:#d0d7de}24.0%{opacity: 1; fill: #3fb950}100%{opacity: 1; fill: #3fb950}}
+@keyframes L10{0%,33.0%{opacity:.2;fill:#d0d7de}36.0%{opacity: 1; fill: #3fb950}100%{opacity: 1; fill: #3fb950}}
+@keyframes L11{0%,45.0%{opacity:.2;fill:#d0d7de}48.0%{opacity: 1; fill: #3fb950}100%{opacity: 1; fill: #3fb950}}
+@keyframes L12{0%,15.0%{width: 0}27.0%{width: 66px}37.0%{width: 133px}55.0%{width: 200px}100%{width: 200px}}
+@keyframes L13{0%,52.0%{opacity:0}55.0%{opacity: 1}100%{opacity: 1}}
+</style>
 </defs>
 
 <!-- Background -->
@@ -93,7 +107,7 @@
 
 <!-- Title -->
 <text x="30" y="38" class="title">field-ai-deploy</text>
-<text x="30" y="56" class="subtitle">config-driven RAG · guardrails · monitoring · Docker</text>
+<text x="30" y="56" class="subtitle">RAG · guardrails · Docker</text>
 
 <!-- Server rack -->
 <g transform="translate(330, 78)">
@@ -115,18 +129,18 @@
 <line x1="80" y1="222" x2="330" y2="222" stroke="#d0d7de" stroke-width="0.5" stroke-dasharray="4 4"/>
 
 <!-- Container boxes -->
-<g class="container-box c1" transform="translate(0, 100)">
+<g transform="translate(0, 100)"><g class="container-box c1">
   <rect x="0" y="0" width="80" height="34" rx="4" fill="#f6f8fa" stroke="#58a6ff" stroke-width="1.5"/>
   <text x="40" y="22" class="mono" font-size="13" fill="#58a6ff" text-anchor="middle">C1</text>
-</g>
-<g class="container-box c2" transform="translate(0, 150)">
+</g></g>
+<g transform="translate(0, 150)"><g class="container-box c2">
   <rect x="0" y="0" width="80" height="34" rx="4" fill="#f6f8fa" stroke="#58a6ff" stroke-width="1.5"/>
   <text x="40" y="22" class="mono" font-size="13" fill="#58a6ff" text-anchor="middle">C2</text>
-</g>
-<g class="container-box c3" transform="translate(0, 200)">
+</g></g>
+<g transform="translate(0, 200)"><g class="container-box c3">
   <rect x="0" y="0" width="80" height="34" rx="4" fill="#f6f8fa" stroke="#58a6ff" stroke-width="1.5"/>
   <text x="40" y="22" class="mono" font-size="13" fill="#58a6ff" text-anchor="middle">C3</text>
-</g>
+</g></g>
 
 <!-- Label -->
 <text x="80" y="88" class="label">CONTAINERS</text>
@@ -139,6 +153,5 @@
   <text x="210" y="12" class="mono progress-label" font-size="12" fill="#3fb950" font-weight="bold">100%</text>
 </g>
 
-<!-- Corner detail -->
-<text x="430" y="308" font-family="'Courier New', monospace" font-size="9" fill="#d0d7de" letter-spacing="1">DEPLOY:ACTIVE</text>
+
 </svg>

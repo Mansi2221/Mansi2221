@@ -9,12 +9,12 @@
     }
     .grid-line { stroke: #1b1f27; stroke-width: 0.5; }
     .card-border { fill: #0d1117; stroke: #21262d; stroke-width: 1.5; rx: 8; }
-    .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #e6edf3; }
-    .subtitle { font-family: 'Courier New', monospace; font-size: 11px; fill: #484f58; letter-spacing: 0.5px; }
-    .label { font-family: 'Courier New', monospace; font-size: 10px; fill: #8b949e; letter-spacing: 1px; }
-    .counter-text { font-family: 'Courier New', monospace; font-size: 13px; }
+    .title { font-family: system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 700; fill: #e6edf3; }
+    .subtitle { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; fill: #9198a1; letter-spacing: 0.5px; }
+    .label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; fill: #8b949e; letter-spacing: 1px; }
+    .counter-text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
     .gate-line { stroke: #58a6ff; stroke-width: 2; stroke-dasharray: 6 4; }
-    .gate-label { font-family: 'Courier New', monospace; font-size: 9px; fill: #58a6ff; letter-spacing: 1.5px; text-anchor: middle; }
+    .gate-label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; fill: #58a6ff; letter-spacing: 1.5px; text-anchor: middle; }
 
     /* Gate pulse */
     .gate-pulse { opacity: 0.15; animation: gatePulse 3s infinite; }
@@ -26,7 +26,7 @@
     /* Request dots - allowed (pass through) */
     .req-allow {
       opacity: 0;
-      animation: reqAllow 2.5s forwards;
+      animation: reqAllow 6s linear infinite;
     }
     .req-allow-1 { animation-delay: 0.5s; }
     .req-allow-2 { animation-delay: 1.2s; }
@@ -51,7 +51,7 @@
     /* Request dots - blocked (bounce back) */
     .req-block {
       opacity: 0;
-      animation: reqBlock 2s forwards;
+      animation: reqBlock 6s linear infinite;
     }
     .req-block-1 { animation-delay: 1.5s; }
     .req-block-2 { animation-delay: 3.0s; }
@@ -92,7 +92,7 @@
 </defs>
 
 <!-- Background -->
-<rect width="560" height="320" fill="#0a0c10" rx="8"/>
+<rect width="560" height="320" fill="#0d1117" rx="8"/>
 <rect x="1" y="1" width="558" height="318" fill="none" stroke="#21262d" stroke-width="1" rx="8"/>
 
 <!-- Grid -->
@@ -143,24 +143,7 @@
 <circle cy="125" r="4" class="req-dot req-block req-block-3"/>
 <circle cy="240" r="4" class="req-dot req-block req-block-4"/>
 
-<!-- Counter -->
-<g transform="translate(30, 295)">
-  <!-- Animated intermediate states -->
-  <text x="0" y="0" class="counter-text counter-anim ca-1"><tspan fill="#3fb950">ALLOWED: 1</tspan>  <tspan fill="#f85149">BLOCKED: 0</tspan></text>
-  <text x="0" y="0" class="counter-text counter-anim ca-2"><tspan fill="#3fb950">ALLOWED: 2</tspan>  <tspan fill="#f85149">BLOCKED: 1</tspan></text>
-  <text x="0" y="0" class="counter-text counter-anim ca-3"><tspan fill="#3fb950">ALLOWED: 4</tspan>  <tspan fill="#f85149">BLOCKED: 1</tspan></text>
-  <text x="0" y="0" class="counter-text counter-anim ca-4"><tspan fill="#3fb950">ALLOWED: 5</tspan>  <tspan fill="#f85149">BLOCKED: 1</tspan></text>
-  <text x="0" y="0" class="counter-text counter-anim ca-5"><tspan fill="#3fb950">ALLOWED: 6</tspan>  <tspan fill="#f85149">BLOCKED: 2</tspan></text>
-  <text x="0" y="0" class="counter-text counter-anim ca-6"><tspan fill="#3fb950">ALLOWED: 7</tspan>  <tspan fill="#f85149">BLOCKED: 2</tspan></text>
-  <text x="0" y="0" class="counter-text counter-anim ca-7"><tspan fill="#3fb950">ALLOWED: 8</tspan>  <tspan fill="#f85149">BLOCKED: 2</tspan></text>
-  <text x="0" y="0" class="counter-text counter-anim ca-8"><tspan fill="#3fb950">ALLOWED: 9</tspan>  <tspan fill="#f85149">BLOCKED: 3</tspan></text>
-  <text x="0" y="0" class="counter-text counter-anim ca-9"><tspan fill="#3fb950">ALLOWED: 10</tspan>  <tspan fill="#f85149">BLOCKED: 3</tspan></text>
-  <text x="0" y="0" class="counter-text counter-anim ca-10"><tspan fill="#3fb950">ALLOWED: 11</tspan>  <tspan fill="#f85149">BLOCKED: 4</tspan></text>
-  <text x="0" y="0" class="counter-text counter-anim ca-11"><tspan fill="#3fb950">ALLOWED: 11</tspan>  <tspan fill="#f85149">BLOCKED: 4</tspan></text>
-  <!-- Final state -->
-  <text x="0" y="0" class="counter-text counter-final"><tspan fill="#3fb950">ALLOWED: 12</tspan>  <tspan fill="#f85149">BLOCKED: 4</tspan></text>
-</g>
+<g font-size="15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><circle cx="35" cy="291" r="5" fill="#3fb950"/><text x="48" y="296" fill="#3fb950">allowed</text><circle cx="140" cy="291" r="5" fill="#f85149"/><text x="153" y="296" fill="#f85149">blocked</text></g>
 
-<!-- Corner detail -->
-<text x="460" y="308" font-family="'Courier New', monospace" font-size="9" fill="#21262d" letter-spacing="1">AUTH:ACTIVE</text>
+
 </svg>

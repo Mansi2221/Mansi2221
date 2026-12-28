@@ -11,8 +11,7 @@
 
     .node-box {
       fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.5; rx: 6;
-      opacity: 0;
-      animation: nodeIn 0.3s forwards;
+      animation: hot 6s infinite;
     }
     .node-box:hover { stroke: #58a6ff; }
 
@@ -29,24 +28,21 @@
     .col-3 .node-box:nth-child(4) { animation-delay: 1.6s; }
     .col-3 .node-box:nth-child(5) { animation-delay: 1.75s; }
 
-    @keyframes nodeIn {
-      0% { opacity: 0; transform: translateY(6px); }
-      100% { opacity: 1; transform: translateY(0); }
-    }
+    @keyframes hot { 0%,25%,100% { stroke: #d0d7de; } 8% { stroke: #58a6ff; } }
 
     .node-label {
-      font-family: 'Courier New', Consolas, monospace;
-      font-size: 12px; fill: #1f2328; text-anchor: middle;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 17px; fill: #1f2328; text-anchor: middle;
       dominant-baseline: central;
     }
     .col-title {
-      font-family: 'Courier New', Consolas, monospace;
-      font-size: 10px; fill: #57606a; text-anchor: middle;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px; fill: #57606a; text-anchor: middle;
       letter-spacing: 2px;
     }
     .section-title {
-      font-family: 'Courier New', Consolas, monospace;
-      font-size: 11px; fill: #57606a; letter-spacing: 3px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 14px; fill: #57606a; letter-spacing: 3px;
     }
 
     /* Flowing dots */
@@ -177,17 +173,17 @@
 <text x="600" y="60" class="col-title">ENGINE</text>
 <g class="col-2">
   <!-- Claude API -->
-  <rect x="500" y="76" width="160" height="44" class="node-box"/>
-  <text x="580" y="102" class="node-label">Claude API</text>
+  <rect x="490" y="76" width="220" height="44" class="node-box"/>
+  <text x="600" y="102" class="node-label">Claude API</text>
   <!-- LangChain -->
-  <rect x="500" y="146" width="160" height="44" class="node-box"/>
-  <text x="580" y="172" class="node-label">LangChain</text>
+  <rect x="490" y="146" width="220" height="44" class="node-box"/>
+  <text x="600" y="172" class="node-label">LangChain</text>
   <!-- DSPy -->
-  <rect x="500" y="216" width="160" height="44" class="node-box"/>
-  <text x="580" y="242" class="node-label">DSPy</text>
+  <rect x="490" y="216" width="220" height="44" class="node-box"/>
+  <text x="600" y="242" class="node-label">DSPy</text>
   <!-- FastAPI -->
-  <rect x="500" y="286" width="160" height="44" class="node-box"/>
-  <text x="580" y="312" class="node-label">FastAPI</text>
+  <rect x="490" y="286" width="220" height="44" class="node-box"/>
+  <text x="600" y="312" class="node-label">FastAPI</text>
 </g>
 
 <!-- ===== Column 3: INFRA ===== -->
@@ -211,10 +207,10 @@
 </g>
 
 <!-- Column sub-labels -->
-<text x="240" y="340" class="col-title" style="font-size:9px; fill:#57606a;">frontend · styling</text>
-<text x="600" y="370" class="col-title" style="font-size:9px; fill:#57606a;">LLM · agents · serving</text>
-<text x="960" y="370" class="col-title" style="font-size:9px; fill:#57606a;">deploy · store · host</text>
+<text x="240" y="370" class="col-title" style="font-size:13px;letter-spacing:.5px; fill:#57606a;">frontend · styling</text>
+<text x="600" y="370" class="col-title" style="font-size:13px;letter-spacing:.5px; fill:#57606a;">LLM · agents · serving</text>
+<text x="960" y="370" class="col-title" style="font-size:13px;letter-spacing:.5px; fill:#57606a;">deploy · store · host</text>
 
 <!-- Ambient corner text -->
-<text x="1090" y="392" font-family="'Courier New', monospace" font-size="9" fill="#d0d7de" letter-spacing="1">v2.1</text>
+
 </svg>
