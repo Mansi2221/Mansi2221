@@ -1,16 +1,27 @@
-name: Update Field Log
+name: Update live README
 
 on:
   schedule:
-    - cron: '0 6 * * *'
+    - cron: '17 */6 * * *'
   workflow_dispatch:
+  issues:
+    types: [opened]
 
 permissions:
   contents: write
+  issues: write
+
+concurrency:
+  group: live-readme
+  cancel-in-progress: false
 
 jobs:
-  update-field-log:
+  update:
+    if: github.event_name != 'issues' || github.event.issue.title == 'fde deploy'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
 
@@ -18,15 +29,22 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Generate Field Log SVG
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Refresh the live panel
+        run: node scripts/live.mjs
+
+      - name: Refresh the pull request log
+        if: github.event_name != 'issues'
         run: node scripts/generate-field-log.mjs
 
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/field-log-dark.svg assets/field-log-light.svg
-          git diff --staged --quiet || git commit -m "chore: update field log [skip ci]"
+          git add assets/live-dark.svg assets/live-light.svg assets/field-log-dark.svg assets/field-log-light.svg data
+          git diff --staged --quiet && exit 0
+          git commit -m "chore: refresh live README [skip ci]"
+          git pull --rebase
           git push
+
+      - name: Thank visitors and close their issues
+        run: node scripts/live.mjs close
