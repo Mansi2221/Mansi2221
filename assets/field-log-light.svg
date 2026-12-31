@@ -17,9 +17,9 @@
 <!-- Counters -->
 <g transform="translate(790, 44)">
   <circle cx="0" cy="0" r="4" fill="#8250df"/>
-  <text x="10" y="4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#57606a">1 merged</text>
+  <text x="10" y="4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#57606a">2 merged</text>
   <circle cx="120" cy="0" r="4" fill="#1a7f37"/>
-  <text x="130" y="4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#57606a">8 open</text>
+  <text x="130" y="4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#57606a">7 open</text>
   <circle cx="220" cy="0" r="4" fill="#57606a"/>
   <text x="230" y="4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#57606a">3 closed</text>
 </g>
@@ -31,62 +31,62 @@
 
     <g>
       <rect x="40" y="68" width="1120" height="40" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
-      <circle cx="62" cy="89" r="4" fill="#1a7f37"/>
-      <text x="80" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">OPEN</text>
-      <text x="160" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">dspy</text>
-      <text x="350" y="93" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: tolerate loose whitespace in ChatAdapter field hea</text>
-      <text x="930" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#10967</text>
-      <text x="1040" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-27</text>
+      <circle cx="62" cy="89" r="4" fill="#8250df"/>
+      <text x="80" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">MERGED</text>
+      <text x="160" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">FinRL</text>
+      <text x="350" y="93" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: use UTC-aware timestamps in CCXT processor to prev</text>
+      <text x="930" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#1488</text>
+      <text x="1040" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-31</text>
     </g>
 
     <g>
       <rect x="40" y="110" width="1120" height="40" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
-      <circle cx="62" cy="131" r="4" fill="#57606a"/>
-      <text x="80" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">CLOSED</text>
-      <text x="160" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">browser-use</text>
-      <text x="350" y="135" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: escape lone surrogates in printable() to prevent U</text>
-      <text x="930" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#6587</text>
-      <text x="1040" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-25</text>
+      <circle cx="62" cy="131" r="4" fill="#1a7f37"/>
+      <text x="80" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">OPEN</text>
+      <text x="160" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">dspy</text>
+      <text x="350" y="135" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: tolerate loose whitespace in ChatAdapter field hea</text>
+      <text x="930" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#10967</text>
+      <text x="1040" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-27</text>
     </g>
 
     <g>
       <rect x="40" y="152" width="1120" height="40" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
-      <circle cx="62" cy="173" r="4" fill="#8250df"/>
-      <text x="80" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">MERGED</text>
-      <text x="160" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">accelerate</text>
-      <text x="350" y="177" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">docs: fix grammar in big model inference guide</text>
-      <text x="930" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#4627</text>
-      <text x="1040" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-22</text>
+      <circle cx="62" cy="173" r="4" fill="#57606a"/>
+      <text x="80" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">CLOSED</text>
+      <text x="160" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">browser-use</text>
+      <text x="350" y="177" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: escape lone surrogates in printable() to prevent U</text>
+      <text x="930" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#6587</text>
+      <text x="1040" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-25</text>
     </g>
 
     <g>
       <rect x="40" y="194" width="1120" height="40" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
-      <circle cx="62" cy="215" r="4" fill="#1a7f37"/>
-      <text x="80" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">OPEN</text>
-      <text x="160" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">vllm</text>
-      <text x="350" y="219" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">[Bugfix] Set finish_reason='length' when offline beam s</text>
-      <text x="930" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#72124</text>
-      <text x="1040" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-20</text>
+      <circle cx="62" cy="215" r="4" fill="#8250df"/>
+      <text x="80" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">MERGED</text>
+      <text x="160" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">accelerate</text>
+      <text x="350" y="219" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">docs: fix grammar in big model inference guide</text>
+      <text x="930" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#4627</text>
+      <text x="1040" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-22</text>
     </g>
 
     <g>
       <rect x="40" y="236" width="1120" height="40" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
-      <circle cx="62" cy="257" r="4" fill="#57606a"/>
-      <text x="80" y="261" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">CLOSED</text>
-      <text x="160" y="261" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">smolagents</text>
-      <text x="350" y="261" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: add encoding='utf-8' to prompts.yaml read in gener</text>
-      <text x="930" y="261" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#3367</text>
+      <circle cx="62" cy="257" r="4" fill="#1a7f37"/>
+      <text x="80" y="261" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">OPEN</text>
+      <text x="160" y="261" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">vllm</text>
+      <text x="350" y="261" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">[Bugfix] Set finish_reason='length' when offline beam s</text>
+      <text x="930" y="261" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#72124</text>
       <text x="1040" y="261" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-20</text>
     </g>
 
     <g>
       <rect x="40" y="278" width="1120" height="40" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
-      <circle cx="62" cy="299" r="4" fill="#1a7f37"/>
-      <text x="80" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">OPEN</text>
-      <text x="160" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">dspy</text>
-      <text x="350" y="303" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: preserve empty string instructions in signatures</text>
-      <text x="930" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#11098</text>
-      <text x="1040" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-19</text>
+      <circle cx="62" cy="299" r="4" fill="#57606a"/>
+      <text x="80" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">CLOSED</text>
+      <text x="160" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">smolagents</text>
+      <text x="350" y="303" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: add encoding='utf-8' to prompts.yaml read in gener</text>
+      <text x="930" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#3367</text>
+      <text x="1040" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-20</text>
     </g>
 
     <g>
@@ -94,38 +94,38 @@
       <circle cx="62" cy="341" r="4" fill="#1a7f37"/>
       <text x="80" y="345" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">OPEN</text>
       <text x="160" y="345" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">dspy</text>
-      <text x="350" y="345" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: BootstrapFewShot.compile raises ValueError on empt</text>
-      <text x="930" y="345" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#11097</text>
+      <text x="350" y="345" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: preserve empty string instructions in signatures</text>
+      <text x="930" y="345" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#11098</text>
       <text x="1040" y="345" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-19</text>
     </g>
 
     <g>
       <rect x="40" y="362" width="1120" height="40" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
-      <circle cx="62" cy="383" r="4" fill="#57606a"/>
-      <text x="80" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">CLOSED</text>
-      <text x="160" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">qdrant-client</text>
-      <text x="350" y="387" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: let api_key replace an api-key header for gRPC too</text>
-      <text x="930" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#1750</text>
-      <text x="1040" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-18</text>
+      <circle cx="62" cy="383" r="4" fill="#1a7f37"/>
+      <text x="80" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">OPEN</text>
+      <text x="160" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">dspy</text>
+      <text x="350" y="387" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: BootstrapFewShot.compile raises ValueError on empt</text>
+      <text x="930" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#11097</text>
+      <text x="1040" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-19</text>
     </g>
 
     <g>
       <rect x="40" y="404" width="1120" height="40" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
-      <circle cx="62" cy="425" r="4" fill="#1a7f37"/>
-      <text x="80" y="429" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">OPEN</text>
-      <text x="160" y="429" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">litellm</text>
-      <text x="350" y="429" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix(guardrails): unmask bare PII tokens models write wi</text>
-      <text x="930" y="429" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#58410</text>
-      <text x="1040" y="429" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-14</text>
+      <circle cx="62" cy="425" r="4" fill="#57606a"/>
+      <text x="80" y="429" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">CLOSED</text>
+      <text x="160" y="429" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">qdrant-client</text>
+      <text x="350" y="429" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: let api_key replace an api-key header for gRPC too</text>
+      <text x="930" y="429" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#1750</text>
+      <text x="1040" y="429" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-18</text>
     </g>
 
     <g>
       <rect x="40" y="446" width="1120" height="40" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
       <circle cx="62" cy="467" r="4" fill="#1a7f37"/>
       <text x="80" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">OPEN</text>
-      <text x="160" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">crewAI</text>
-      <text x="350" y="471" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: deduplicate shared LLM usage in calculate_usage_me</text>
-      <text x="930" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#9644</text>
+      <text x="160" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">litellm</text>
+      <text x="350" y="471" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix(guardrails): unmask bare PII tokens models write wi</text>
+      <text x="930" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#58410</text>
       <text x="1040" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-14</text>
     </g>
 
@@ -134,8 +134,8 @@
       <circle cx="62" cy="509" r="4" fill="#1a7f37"/>
       <text x="80" y="513" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">OPEN</text>
       <text x="160" y="513" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">crewAI</text>
-      <text x="350" y="513" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">docs: add runnable offline custom LLM quick-start examp</text>
-      <text x="930" y="513" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#9651</text>
+      <text x="350" y="513" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: deduplicate shared LLM usage in calculate_usage_me</text>
+      <text x="930" y="513" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#9644</text>
       <text x="1040" y="513" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-14</text>
     </g>
 
@@ -144,8 +144,8 @@
       <circle cx="62" cy="551" r="4" fill="#1a7f37"/>
       <text x="80" y="555" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e" letter-spacing="0.5">OPEN</text>
       <text x="160" y="555" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0969da">crewAI</text>
-      <text x="350" y="555" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">fix: enforce image format check for file_path in save_a</text>
-      <text x="930" y="555" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#9652</text>
+      <text x="350" y="555" font-family="system-ui, sans-serif" font-size="16" fill="#1f2328">docs: add runnable offline custom LLM quick-start examp</text>
+      <text x="930" y="555" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">#9651</text>
       <text x="1040" y="555" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">2026-12-14</text>
     </g>
 </svg>
